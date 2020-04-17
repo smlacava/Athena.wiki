@@ -1,7 +1,4 @@
-# <span style="color:blue">ATHENA</span>
-<p align="center">
-  <img src="https://github.com/smlacava/Athena/logo.png" width="250" title="hover text">
-</p>
+![](https://github.com/smlacava/Athena/logo.png)
 
 When you open the Athena, the first showed screen is the following:
 
