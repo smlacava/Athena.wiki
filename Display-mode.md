@@ -21,7 +21,7 @@ In the following interface you can watch the first of the signals' files contain
 Let's learn how this interface works
 
 To **switch between signals** you can use the *< Previous* button to show the previous case, and the *Next >* button to show the following one.
-![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/subjects_swith.png)
+![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/subjects_switch.png)
 
 
 To **manually translate forward and back** the time series, you can use the arrows buttons.
