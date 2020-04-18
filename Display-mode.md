@@ -1,0 +1,30 @@
+# <span style="color:blue">ATHENA</span>
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/logo.png" width="400" title="hover text">
+</p>
+
+
+
+The **display mode** allows you to watch your signals, easily switching between them.
+Thanks to an intractive interface, you can filter your signal, select some locations to show, watch different epochs and verify any variation during the time, change the showed amount of time and, finally, save a segment of any signal.
+
+First of all, in the following interface you have to select the directory which contains all your signals.
+![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/directory.png)
+Here you can insert the name of the directory (with its path) in the text box, or search it on your computer through the button next to it.
+![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/directory_button_cursor.png)
+Note that if you have switched between modes, for example if you computed a guided study or if you used it before in the same session, you will find the previously setted data directory in the text box, so you can change or use it again.
+Now you can push the *Next >* button and go to watch your signals.
+
+
+In the following interface you can watch the first of the signals' files contained in your data directory.
+![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/display.png)
+Let's learn how this interface works
+
+To **switch between signals** you can use the *< Previous* button to show the previous case, and the *Next >* button to show the following one.
+![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/subjects_swith.png)
+
+
+To **manually translate forward and back** the time series, you can use the arrows buttons.
+![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/manual_time.png)
+Here, you can go a *second* or an *epoch* forward or back with the internal buttons or to the external ones, respectively.
+In this case an epoch is intended as the same amount of time as the one showed by the interface.
