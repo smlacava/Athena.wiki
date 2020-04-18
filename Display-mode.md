@@ -128,3 +128,9 @@ Finally, if you need some information can always use the **help button**, which 
 <p align="center">
      <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/help.png" width="1000" title="hover text">
 </p>
+
+# <span style="color:blue"></span>
+
+When you have finished analyzing visually and extracting segments of signals, you can immediately start to perform a study with the pipeline offered by _Athena_, or perhaps continue the visual analysis in the frequency domain.
+
+So go back to the [**initial interface**](https://github.com/smlacava/Athena/wiki/Athena) and start your study right away!
