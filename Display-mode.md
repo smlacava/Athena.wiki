@@ -21,11 +21,15 @@ In the following interface you can watch the first of the signals' files contain
 ![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/display.png)
 Let's learn how this interface works
 
-To **switch between signals** you can use the *< Previous* button to show the previous case, and the *Next >* button to show the following one.
-![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/subjects_switch.png)
+To **switch between signals** you can use the *<Previous* button to show the previous case, and the *Next>* button to show the following one.
+<p align="right">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/subjects_switch.png" width="400" title="hover text">
+</p>
 
 
 To **manually translate forward and back** the time series, you can use the arrows buttons.
-![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/manual_time.png)
+<p align="right">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/manual_time.png" width="400" title="hover text">
+</p>
 Here, you can go a *second* or an *epoch* forward or back with the internal buttons or to the external ones, respectively.
 In this case an epoch is intended as the same amount of time as the one showed by the interface.
