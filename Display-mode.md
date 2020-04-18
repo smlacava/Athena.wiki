@@ -1,4 +1,4 @@
-# <span style="color:blue">ATHENA</span>
+# <span style="color:blue">DISPLAY MODE</span>
 <p align="center">
   <img src="https://github.com/smlacava/Athena/blob/master/docs/logo.png" width="400" title="hover text">
 </p>
