@@ -75,7 +75,7 @@ To have a better look to the signal, you can choose the **amount of time to show
 You can also **zoom in** on it, using a value greater than one, or to decrease it by using a value lower than one.
 
 <p align="center">
-     <span style="color:white">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/zoom.png" width="800" title="hover text">
+     <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/zoom.png" width="780" title="hover text"><span style="color:white">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 </p>
 
 You can also choose to watch **only some locations**.
@@ -83,7 +83,7 @@ You can also choose to watch **only some locations**.
 In this case, the toolbox will open an interface where you can select the wished locations, and to select more than one locations you have to have the _CTRL_ key pressed, or you can select more contiguous locations by click on the first with the mouse or your pad and on the last having the _Shift_ key (⇧) pressed on your keyboard.
 
 <p align="center">
-     <span style="color:white">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/locs_select.png" width="800" title="hover text">
+     <span style="color:white"></span><img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/locs_select.png" width="680" title="hover text"><span style="color:white">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 </p>
 
 # <span style="color:blue"></span>
