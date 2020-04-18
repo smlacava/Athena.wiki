@@ -1,4 +1,4 @@
-# <span style="color:blue">DISPLAY MODE</span>
+# <span style="color:blue"></span>
 <p align="center">
   <img src="https://github.com/smlacava/Athena/blob/master/docs/logo.png" width="400" title="hover text">
 </p>
@@ -8,6 +8,7 @@
 The **display mode** allows you to watch your signals, easily switching between them.
 Thanks to an intractive interface, you can filter your signal, select some locations to show, watch different epochs and verify any variation during the time, change the showed amount of time and, finally, save a segment of any signal.
 
+# <span style="color:blue"></span>
 First of all, in the following interface you have to select the directory which contains all your signals.
 ![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/directory.png)
 Here you can insert the name of the directory (with its path) in the text box, or search it on your computer through the button next to it.
@@ -15,7 +16,7 @@ Here you can insert the name of the directory (with its path) in the text box, o
 Note that if you have switched between modes, for example if you computed a guided study or if you used it before in the same session, you will find the previously setted data directory in the text box, so you can change or use it again.
 Now you can push the *Next >* button and go to watch your signals.
 
-
+# <span style="color:blue"></span>
 In the following interface you can watch the first of the signals' files contained in your data directory.
 ![](https://github.com/smlacava/Athena/blob/master/docs/display_mode/display.png)
 Let's learn how this interface works
