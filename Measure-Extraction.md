@@ -50,12 +50,15 @@ In the following interface, you can set all the **parameters** that you want to 
   <img src="https://github.com/smlacava/Athena/blob/master/docs/extraction/PSDr.png" width="1000" title="hover text">
 </p>
 The required parameters are:
-- **Sampling frequency**
-- **Cut frequencies**
-- **Number of epochs**
-- **Time for epoch**
-- **Starting time**
-- **Total band**
+<ul>
+ <li> Sampling frequency </li>
+ <li> Cut frequencies </li>
+ <li> Number of epochs </li>
+ <li> Time for epoch </li>
+ <li> Starting time </li>
+ <li> Total band </li>
+</ul>
+
 All the measures have the same parameters, except the PSDr which also needs the _total band_ parameter.
 
 ## <span style="color:blue"></span>
@@ -99,3 +102,25 @@ For example, it may be useful in cases such as time series relative to extracted
 The **total band** is a parameter used in the PSDr extraction only, because it represents the relativization frequency band for this measure.
 
 To know its use, you can read in the following list, which briefly explains all the extractable measures.
+
+# <span style="color:black">The measures</span>
+Actually, you can extract three types of measures:
+<ul>
+<li> Power measures </li>
+<li> Connectivity measures </li>
+<li> Aperiodic measures </li>
+</ul>
+
+##
+
+As **power** measure, you can extract the **relative PSD** (**PSDr**, _relative power spectral density_).
+
+This measure consist in an evaluation of the area under the power spectrum between two cut frequencies, and the relativization is a normalization obtained by dividing the total power contribution of a certain band with respect to the total band (relativization band).
+
+This measure has been chosen instead of a classical _power spectral density_ because it reduces inﬂuence of the errors in the arrangement of the electrodes on the scalp or by small gain diﬀerences in the chain of ampliﬁcation, even if it leads to other disadvantages due to the consequent inter-correlation between the frequency bands (the increase of one contribution determines a false reduction of the others).
+
+Furthermore, this measure is estimed through the [**Welch's method**](https://ieeexplore.ieee.org/document/1161901).
+
+##
+
+
