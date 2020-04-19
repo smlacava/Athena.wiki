@@ -7,7 +7,7 @@
 
 The **display mode** allows you to watch your signals, easily switching between them.
 
-Thanks to an intractive interface, you can filter your signal, select some locations to show, watch different epochs and verify any variation during the time, change the showed amount of time and, finally, save a segment of any signal.
+Thanks to an intractive interface, you can [filter](https://github.com/smlacava/Athena/wiki/Filter) your signal, select some locations to show, watch different epochs and verify any variation during the time, change the showed amount of time and, finally, save a segment of any signal.
 
 <br><br><br><br>
 
