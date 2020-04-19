@@ -9,7 +9,9 @@ The **display mode** allows you to watch your signals, easily switching between 
 
 Thanks to an intractive interface, you can filter your signal, select some locations to show, watch different epochs and verify any variation during the time, change the showed amount of time and, finally, save a segment of any signal.
 
-# <span style="color:blue"></span>
+<br><br><br><br>
+
+# <span style="color:black">The directory</span>
 
 First of all, in the following interface you have to select the **directory** which contains all your signals.
 
@@ -27,7 +29,9 @@ Note that if you have switched between study modalities, for example if you comp
 
 Now you can push the _Next >_ button and go to watch your signals.
 
-# <span style="color:blue"></span>
+<br><br><br><br>
+
+# <span style="color:blue">Display the signals</span>
 
 In the following interface you can watch the first of the signals' files contained in your data directory.
 
@@ -37,7 +41,7 @@ In the following interface you can watch the first of the signals' files contain
 
 Let's learn how this interface works
 
-# <span style="color:blue"></span>
+## <span style="color:blue"></span>
 
 To **switch between signals** you can use the _< Previous_ button to show the previous case, or the _Next >_ button to show the following one.
 
@@ -68,7 +72,7 @@ Through the toolbar you can also show a **chosen istant** of time, go to the **e
      <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/show_time.png" width="1000" title="hover text">
 </p>
 
-# <span style="color:blue"></span>
+## <span style="color:blue"></span>
 
 To have a better look to the signal, you can choose the **amount of time to show**, which will correspond to an epoch when you forward and backwards in it.
 
@@ -86,7 +90,7 @@ In this case, the toolbox will open an interface where you can select the wished
      <span style="color:white"></span><img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/locs_select.png" width="700" title="hover text">
 </p>
 
-# <span style="color:blue"></span>
+## <span style="color:blue"></span>
 
 You can choose to **filter** your signal through a bandpass filter, and so decide if you want to see the filtered or the non-filtered signal.
 
@@ -96,7 +100,7 @@ You can choose to **filter** your signal through a bandpass filter, and so decid
 
 You can always change the cut frequencies and, when you switch from a subject to another one, the cut frequency remain stored to allow you to filter each signal using the same parameters.
 
-# <span style="color:blue"></span>
+## <span style="color:blue"></span>
 
 Once the visual inspection is finished, you can extract and **save** a segment of the signal, choosing the starting time and the amount of time to save.
 
@@ -111,7 +115,7 @@ Furthermore, the saved locations will be the only ones showed, so a possibility 
 Notice that you can both save the filtered and the nonfiltered signal: the saved time series is the one showed (so, you can use the _filtered/nonfiltered switch button_ to select it.
 
 
-# <span style="color:blue"></span>
+## <span style="color:blue"></span>
 
 Normally, Athena is able to read the necessary information, such as **sampling frequency** and **locations** relative to each record, automatically from the file of each signal.
 
@@ -129,7 +133,7 @@ Finally, if you need some information can always use the **help button**, which 
      <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/help.png" width="1000" title="hover text">
 </p>
 
-# <span style="color:blue"></span>
+## <span style="color:blue"></span>
 
 When you have finished analyzing visually and extracting segments of signals, you can immediately start to perform a study with the pipeline offered by _Athena_, or perhaps continue the visual analysis in the frequency domain.
 
