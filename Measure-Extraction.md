@@ -123,4 +123,45 @@ Furthermore, this measure is estimed through the [**Welch's method**](https://ie
 
 ##
 
+As **connectivity** measures, you can extract the [**PLV**](https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C) (phase locking value), the [**PLI**](https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.20346) (phase lag index), the [**AEC**](https://doi.org/10.1038/nn.3101) (amplitude envelope correlation) and the [**corrected AEC**](https://doi.org/10.1038/nn.3101) (**AECc**, or orthogonalized AEC, AECo).
+
+Note that the connectivity measure are [filtered](https://github.com/smlacava/Athena/wiki/filter) before the extraction of the measure.
+
+<br><br><br><br>
+
+The **PLV* (phase locking value) is a functional connectivity metric that depends on the instantaneous phase of the signals. 
+
+This measure evaluates the difference between the istantaneous phases of the signals of two different locations, and assume them as functionally connected if this difference remains more or less constant.
+
+<br><br><br><br>
+
+The **PLI** (phase lag index) is a functional connectivity metric which disregards phase locking that is centered around 0  phase difference, in order to exclude volume conduction effects.
+
+For this reason, the PLI generally results less correlated to the power measures than the PLV.
+
+<br><br><br><br>
+
+The **AEC** (amplitude envelope correlation) estimates the degree to which two envelope ﬂuctuations in cortical oscillations are temporally correlated.
+
+Its corrected version, the **AECc** (corrected AEC), is obtained by performing a time-domain orthogonalization procedure on the standard AEC measure.
+
+##
+
+As **aperiodic** measures, this toolbox is able to extract [the **Exponent** and the **Offset**](https://doi.org/10.1101/299859) parameters.
+
+These measures are aperiodic background parameters of the signal spectrum, arrhytmic components which reflect its 1/f activity.
+
+In praticular, the Offset represents the y-intercept of the model fit, while the Exponent is the exponent χ in the 1/f^χ^ formulation (it is equivalent to the slope of a linear fit in the log-log space, with a sign flip).
+
+These measures are extracted in a single frequancy band (so, if you insert more than 2 cut frequencies, the toolbox will evaluate them in a single frequency band between the lower and the higher frequency bands).
+
+<br><br><br><br>
+
+# <span style="color:black">The next step</span>
+
+At the end of the extraction, a subfolder with the name of the measure will be created inside the data directory: it will contain a data file for every subject, with the selected measure extracted for each frequency band and for all the locations, and a text file which contains information about the used parameters.
+
+Now you can extract another measure or go on with the [temporal and spatial average](https://github.com/smlacava/Athena/wiki/Temporal-and-Spatial-average) step.
+
+
 
