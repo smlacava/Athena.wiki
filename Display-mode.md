@@ -7,7 +7,7 @@
 
 The **display mode** allows you to watch your signals, easily switching between them.
 
-Thanks to an intractive interface, you can [filter](https://github.com/smlacava/Athena/wiki/Filter) your signal, select some locations to show, watch different epochs and verify any variation during the time, change the showed amount of time and, finally, save a segment of any signal.
+Thanks to an intractive interface, you can filter your signal, select some locations to show, watch different epochs and verify any variation during the time, change the showed amount of time and, finally, save a segment of any signal.
 
 <br><br><br><br>
 
@@ -92,7 +92,7 @@ In this case, the toolbox will open an interface where you can select the wished
 
 ## <span style="color:blue"></span>
 
-You can choose to **filter** your signal through a bandpass filter, and so decide if you want to see the filtered or the non-filtered signal.
+You can choose to [**filter**](https://github.com/smlacava/Athena/wiki/Filter) your signal through a bandpass filter, and so decide if you want to see the filtered or the non-filtered signal.
 
 <p align="center">
      <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/filter.png" width="1000" title="hover text">
