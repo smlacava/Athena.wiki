@@ -27,4 +27,4 @@ Whenever you need, you can click on the logo button to open this page of the wik
   <img src="https://github.com/smlacava/Athena/blob/master/docs/Analysis/help.png" width="1000" title="hover text">
 </p>
 
-Now you can go further and compute some analysis on your data, o go back to the [measure extraction](https://github.com/smlacava/Athena/wiki/Measure-Extraction) step or to the [spatial and temporal average](https://github.com/smlacava/Athena/wiki/Temporal-and-Spatial-Average) step.
+Now you can go further and compute some analysis on your data, or go back to the [measure extraction](https://github.com/smlacava/Athena/wiki/Measure-Extraction) step or to the [spatial and temporal average](https://github.com/smlacava/Athena/wiki/Temporal-and-Spatial-Average) step.
