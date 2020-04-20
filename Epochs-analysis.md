@@ -8,7 +8,7 @@
 The **epochs analysis** allows you to analyze the variation of a measure between the various epochs for the specified subject.
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/tree/master/docs/epochs_analysis/Epochs.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/tree/master/docs/epochs_analysisEpochs.png" width="1000" title="hover text">
 </p>
 
 As for the other steps, if you did not previously used it, you have to set the data directory of the measure which you want to analyze, either by inserting it in the text box or through the _search_ button.
