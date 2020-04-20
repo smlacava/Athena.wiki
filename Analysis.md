@@ -11,7 +11,7 @@ Currently, you can execute:
 
  - [Epochs analysis](https://github.com/smlacava/Athena/wiki/Epochs-analysis), where you can analyze the variation of a measure between the various epochs for the specified subject
 
- - [Scatter plot analysis](https://github.com/smlacava/Athena/wiki/Scatter-analysis), where you can visually determine if there is any difference in a scatter plot between different measures and different spatial parameters
+ - [Scatter plot analysis](https://github.com/smlacava/Athena/wiki/Scatter-analysis), where you can visually determine if there is any difference in a scatter plot between the two different groups in different measures and different spatial parameters
 
  - [Statistical analysis](https://github.com/smlacava/Athena/wiki/Statistical-analysis), where you can compute different statistical analysis, such as u-tests, analysis on distributions and correlations
 
