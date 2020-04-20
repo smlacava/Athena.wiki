@@ -1,6 +1,6 @@
 # <span style="color:blue">ATHENA</span>
 <p align="center">
-  <img src="logo.png" width="250" title="hover text">
+  <img src="https://github.com/smlacava/Athena/wiki/logo.png" width="250" title="hover text">
 </p>
 
 ***ATHENA*** *(Automatic Toolbox for Handling Experimental Neural Analysis)* is a toolbox which allow to
@@ -14,7 +14,7 @@ It is possible to choose between a guided or a batch mode:
 - The batch mode allows the user to compute the entire study automatically, chosing all the parameters before starting it
 
 <p align="center">
-  <img src="pipeline_simple.png" width="600" title="hover text">
+  <img src="https://github.com/smlacava/Athena/wiki/pipeline_simple.png" width="600" title="hover text">
 </p>
 
 The *pipeline* provided by *ATHENA* can be subdivided in 3 main steps:
@@ -26,7 +26,7 @@ The *pipeline* provided by *ATHENA* can be subdivided in 3 main steps:
    performance, allowing to change parameters and to study the discriminant capability of the extracted measures
 
 <p align="center">
-  <img src="pipeline_extended.png" width="800" title="hover text">
+  <img src="https://github.com/smlacava/Athena/wiki/pipeline_extended.png" width="800" title="hover text">
 </p>
 
 
