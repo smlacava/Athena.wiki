@@ -9,7 +9,7 @@ The **statistical analysis** allows you to explore your data in order to discove
 
 Currently, you can execute:
 
- - [Distributions analysis](https://github.com/smlacava/Athena/wiki/Distributions-analysis), where you can observe and compare the distributions of a measure of the two goups of subjects
+ - [Distributions analysis](https://github.com/smlacava/Athena/wiki/Distributions-analysis), where you can observe and compare the distributions of a measure of the two groups of subjects
 
  - [U Test](https://github.com/smlacava/Athena/wiki/U-Test), where you can execute the Wilcoxon-Mann-Whitney test in order to check if there are significant differences in your data
 
