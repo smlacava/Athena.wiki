@@ -77,4 +77,17 @@ This relationship can be linear or not and, if there are no repeated data values
 
 However, if the observations between the two variables have a similar rank, the Spearman correlation between two variables will be high  between the two variables, and low when observations have a dissimilar rank between the two variables.
 
+<br><br><br><br>
+
+## Statistical hypothesis testing
+A **statistical hypothesis** is a hypothesis that is testable on the basis of observing a process represented through some variables.
+
+A **statistical hypothesis test** is a method used in order to verify the statistical relationship between the two datasets, idealizing a null hypothesis that proposes no relationship between them: this comparison is considered statistically significant if the relationship between the sets of data has a probability value (p-value) lower than a threshold value (α-value) that the null hypothesis is true (so, it can be rejected).
+
+<br>
+
+These tests can be **parametric** or **non-parametric**.
+
+The difference between them is that the parametric tests are based on known distributions of the analyzed data, while the non-parametric tests are distribution-free or are based on distributions which parameters are not specified.
+
 
