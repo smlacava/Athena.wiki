@@ -37,13 +37,44 @@ Before to start computing your statistical analysis, it may be useful to read a 
 
 <br><br><br><br>
 
+## The p-value
+Before talking about the analysis, it may be useful to introduce the concept of **p-value**.
+
+The p-value, or probability value, is the probability of obtaining test results at least as extreme as the results actually observed during the test, assuming that the null hypothesis is correct.
+
+In practice, the smaller the p-value, the higher the **significance** because it tells you that the considered hypothesis may not adequately explain the observation, and the null hypothesis _H_ is rejected if any of these probabilities is less than or equal to a value, called **α-value**.
+
+This value is a threshold value, which is arbitrarily pre-defined, and identifeis the level of significance. 
+
+The α-value is commonly set to 0.05, but can also be reduced in order to increase the conservativeness of the analysis.
+
+<br><br>
+
 ## The correlation
 The **correlation** is a statistical relationship between two random variables. 
 
-This form of dependence can be causal or not, and represents a statistical association which identify the degree to which the cosidered pair of variables are linearly related. 
+This form of dependence can be causal or not, and represents a statistical association which identify the degree to which the cosidered pair of variables are related. 
 
-So the correlation is a measure of dependence which evaluates how much two variables are related.
+So the correlation is a measure of dependence of the two variables.
 
+<br>
 
+The **rank correlation** measures an ordinal association, so the relationship between rankings of different ordinal variables, and evaluates the degree of similarity between two rankings in order to assess the significance of the relation between them.
+
+The **ranking** is the assignment of an order to different observations of a particular variable, so that it is possible to say that an element has _ranking higher than_ (or _lower than_, or _equal to_) another element.
+
+<br>
+
+The **correlation analysis** allows you to explore your data in order to discover underlying patterns and differences between the analyzed sets of data.
+
+There are many correlation analysis, which evaluates different **correlation coefficients** (measures of the degree of the correlation).
+
+<br>
+
+_Athena_ uses the **Spearman's rank correlation coefficient** _ρ_ (rho), which is a nonparametric measure of the rank correlation between two variables, and verify how well the relationship between two variables can be described using a monotonic function.
+
+This relationship can be linear or not and, if there are no repeated data values, a perfect Spearman correlation of ±1  occurs when each of the variables has an identical rank, and so if each one is a perfect monotone function of the other.
+
+However, if the observations between the two variables have a similar rank, the Spearman correlation between two variables will be high  between the two variables, and low when observations have a dissimilar rank between the two variables.
 
 
