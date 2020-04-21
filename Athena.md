@@ -10,7 +10,7 @@ When you open **Athena**, the first showed screen is the following:
 ![](https://github.com/smlacava/Athena/blob/master/docs/Athena.png)
 
 Here, you can switch between the various modalities,which allow to choose to follow the pipeline or to examine the signals in the time domain and in the frequency domain:
-- Through the [**guided mode**](https://github.com/smlacava/Athena/wiki/Measure-Extraction), it is possible to follow the standard pipeline step-by-step, having the possibility to 
+- Through the [**guided mode**](https://github.com/smlacava/Athena/wiki/Guided-mode), it is possible to follow the standard pipeline step-by-step, having the possibility to 
   repeat the steps and to change every parameter whenever you want (it is expecially suggested for a first-time approach)
 - Through the **batch mode**, it is possible to automatize the pipeline by using a text file which contains all the 
   parameters used in the study  
