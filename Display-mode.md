@@ -1,6 +1,6 @@
 # <span style="color:blue"></span>
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/logo.png" width="400" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/logo.png" width="300" title="hover text">
 </p>
 
 
