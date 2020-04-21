@@ -31,4 +31,4 @@ You can also _Export_ your analysis in an external figure, which you can modify 
   <img src="https://github.com/smlacava/Athena/blob/master/docs/distributions/export.png" width="1000" title="hover text">
 </p>
 
-Now you can execute other distributions analysis or return to the previous interface in order to execute other [statistical analysis](https://github.com/smlacava/Athena/wiki/Statistical-analysis) .
+Now you can execute other distributions analysis or return to the previous interface in order to execute other [statistical analysis](https://github.com/smlacava/Athena/wiki/Statistical-analysis).
