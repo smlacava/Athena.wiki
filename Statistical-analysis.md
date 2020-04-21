@@ -18,16 +18,19 @@ Currently, you can execute:
  - [Index correlation](https://github.com/smlacava/Athena/wiki/Index-correlation), where you can verify if there is any relationship between a measure and an external index
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/statistical_analysis/Analysis.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/statistical_analysis/help.png" width="1000" title="hover text">
 </p>
 
 If do not remember what a statistical analysis is, you can always go on the button with the analysis name with the cursor of your mouse: a brief tooltip about it will be showed to you.
 
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/statistical_analysis/tooltip.png" width="1000" title="hover text">
+</p>
 
 Whenever you need, you can click on the logo button to open this page of the wiki on a web browser.
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/statisitical_analysis/help.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/statistical_analysis/help.png" width="1000" title="hover text">
 </p>
 
-Now you can go further and compute some analysis on your data, or go back to the [measure extraction](https://github.com/smlacava/Athena/wiki/Measure-Extraction) step or to the [spatial and temporal average](https://github.com/smlacava/Athena/wiki/Temporal-and-Spatial-Average) step.
+Now you can move on one of the available statistical analysis, or return to [the previous interface](https://github.com/smlacava/Athena/wiki/Analysis) in order to execute other analysis.
