@@ -21,7 +21,7 @@ Currently, you can execute:
   <img src="https://github.com/smlacava/Athena/blob/master/docs/statistical_analysis/help.png" width="1000" title="hover text">
 </p>
 
-If do not remember what a statistical analysis is, you can always go on the button with the analysis name with the cursor of your mouse: a brief tooltip about it will be showed to you.
+If you do not remember what a statistical analysis is, you can always go on the button with the analysis name with the cursor of your mouse: a brief tooltip about it will be showed to you.
 
 <p align="center">
   <img src="https://github.com/smlacava/Athena/blob/master/docs/statistical_analysis/tooltip.png" width="1000" title="hover text">
