@@ -51,11 +51,10 @@ The α-value is commonly set to 0.05, but can also be reduced in order to increa
 <br><br>
 
 ## The correlation
-The **correlation** is a statistical relationship between two random variables. 
+The **correlation** is a statistical relationship between two variables, which represents a measure of the dependence between them.
 
 This form of dependence can be causal or not, and represents a statistical association which identify the degree to which the cosidered pair of variables are related. 
 
-So the correlation is a measure of dependence of the two variables.
 
 <br>
 
