@@ -40,15 +40,43 @@ In the classification step, each tree will classify any test sample, and the fin
 
 _Athena_ simply uses the majority rule to assign the final class label, which consists in assigning the most frequently predicted label.
 
+<br>
 
 This classifier tends to reduce the probability of overfitting respect to the Decision Tree classifier, and generally provides better performance.
 
+<br><br><br><br>
+
+## The Random Forest classification step
+
+_Athena_ allows you to set some parameters of the classifier, such as the **number of repetitions** of the training-test cycle, the **number of trees** from which it is composed and the **fraction of resample** of the training samples to use in order to train each tree, or select the **default parameters** which will automatically be set by the toolbox (1000 repetitions, 7 trees and a fraction of resample value equal to 0.5, evaluated with a training-test split with a training fraction equal to 0.8).
+
+Here, you can also decide to try the Decision Tree classifier instead.
+
+Furthermore, you have to select one of the [evaluation methods](https://github.com/smlacava/Athena/wiki/Evaluation-methods).
+
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/classification/classifiers.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/Random-Forest.png" width="1000" title="hover text">
 </p>
 
-Currently, you can select:
- - The [Random Forest classifier](https://github.com/smlacava/Athena/wiki/Random-Forest-classifier), an ensamble classifier obtained by aggregating more decision tree classifiers (here, you can also use a decision tree classifier)
- - The [Neural Network classifier](https://github.com/smlacava/Athena/wiki/Neural-Network-classifier), a classifier composed of a multilayer artificial neural network, resulting by a set of preceptrons.
+You can also choose to reduce the used features through a [**PCA**](https://github.com/smlacava/Athena/wiki/Principal-Component-Analysis), which analysis result will however be shown before starting the classification repetitions.
 
-Finally, you can try them by changing their parameters, or you can return to the [analysis](https://github.com/smlacava/Athena/wiki/Random-Forest-classifier) list.
+
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/pca.png" width="1000" title="hover text">
+</p>
+
+After all the repetitions will be finished, inside your main data directory will be created, inside a _Classification_ folder, a file which contains all the used parameters and the performance.
+
+The **confusion matrix**, with the resulting average accuracy value, will be showed in a figure.
+
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/confusion_matrix.png" width="1000" title="hover text">
+</p>
+
+Also the **ROC** curve will be shown with the corresponding **AUC** value.
+
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/roc.png" width="1000" title="hover text">
+</p>
+
+Finally, you can repeat it by changing the parameters or the evaluation method, or you can return to the [classifiers](https://github.com/smlacava/Athena/wiki/Classification) list.
