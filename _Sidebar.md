@@ -16,4 +16,5 @@
    - [**Classification**](https://github.com/smlacava/Athena/wiki/Classification)
      - [Random Forest classifier](https://github.com/smlacava/Athena/wiki/Random-Forest-classifier)
      - [Neural Network classifier](https://github.com/smlacava/Athena/wiki/Neural-Network-classifier)
+     - [Performance](https://github.com/smlacava/Athena/wiki/Performance)
  - [**Batch mode**](https://github.com/smlacava/Athena/wiki/Batch-mode)
