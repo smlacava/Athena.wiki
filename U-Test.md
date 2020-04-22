@@ -7,7 +7,7 @@
 
 Also known as Wilcoxon–Mann–Whitney test, the **U Test** is a nonparametric statistical test which verify if there are differences between the two groups' set of data.
 
-In particular, this test can be used to investigate whether the two groups of data shows the same distribution or not, and the result is given it terms of probability: if the **p-value** (probability that the data of the two sets belong to the same distribution) that the two groups comes from different distributions is higher than a threshold, called **alpha value**, the two sets' distributions can be considered as significantly different.
+In particular, this test can be used to investigate whether the two groups of data shows the same distribution or not, and the result is given it terms of probability: if the **p-value** (probability that the data of the two sets belong to the same distribution) that the two groups comes from different distributions is higher than a threshold, called **α-value**, the two sets' distributions can be considered as significantly different.
 
 <p align="center">
   <img src="https://github.com/smlacava/Athena/blob/master/docs/utest/utest.png" width="1000" title="hover text">
