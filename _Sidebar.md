@@ -19,3 +19,4 @@
      - [Performance](https://github.com/smlacava/Athena/wiki/Performance)
  - [**Batch mode**](https://github.com/smlacava/Athena/wiki/Batch-mode)
  - [**Filter**](https://github.com/smlacava/Athena/wiki/Filter)
+ - [**File formats**](https://github.com/smlacava/Athena/wiki/File-formats)
