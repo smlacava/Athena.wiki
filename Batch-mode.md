@@ -46,8 +46,8 @@ Here you can also decide to try all the available classifiers: in this case the 
   <img src="https://github.com/smlacava/Athena/blob/master/docs/batch/batch.png" width="1000" title="hover text">
 </p>
 
-Remember that you can always open this page of the wiki by clicking on the logo button, in order to open it in a web browser.
+Remember that you can always open this page of the wiki by clicking on the _logo button_, in order to open it in a web browser.
 
-Now you can make studies and experiments, change the parameters by only changing the text file, launch the study and leave it work alone while you are making other stuff.
+Now you can _RUN_ studies and experiments, change the parameters by only changing the text file, launch the study and leave it work alone while you are making other stuff.
 
 If you want instead to return to the guided mode, or analyze variations during the time of the signals and their sprectum, you can click on the _< Back_ button in order to return to the [initial interface](https://github.com/smlacava/Athena/wiki/Athenar) and select another study mode.
