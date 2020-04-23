@@ -12,6 +12,13 @@ The **classifier** is an algorithm that implements classification and, after a f
 
 An observation is called **sample** (or **example**) and consist of a set of **features**, variariables which compose the **pattern** of this one, and has a label which identify the class to which it belongs to.
 
+<br>
+
+There are various methods which can be used in order to evaluate the performance of a classifier, as well as various parameters.
+
+To have a look of these techniques and parameters, you can read the [Performance](https://github.com/smlacava/Athena/wiki/Performance) page of the wiki.
+
+
 <br><br><br><br>
 
 ## The dataset
