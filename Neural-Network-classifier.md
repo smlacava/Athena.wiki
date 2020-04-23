@@ -9,57 +9,78 @@ Before starting the classification process, it may be useful to introduce the Pe
 
 <br><br><br><br>
 
-## Perceptron
+## Perceptron classifier
 
-The [**perceptron**](https://psycnet.apa.org/doiLanding?doi=10.1037%2Fh0042519) is an algorithm for supervised learning which can implement a classification function. 
+The [**perceptron**](https://psycnet.apa.org/doiLanding?doi=10.1037%2Fh0042519) is a supervised learning model which can implement a classification function. 
 
 A single perceptron can only implement a linear classification function which can decide what is the belonging class of a sample represented as a vector of number, combining a set of weights with the feature vector.
 
-So, the problem of training consists in assigning the appropriate weights to the connections between the perceptron and each
+The naive model is composed by:
+ - the perceptron, which simply represents a summation
+ - an input for any feature
+ - a weighted connection between any input and the perceptron
+ - the output
+ - a bias, which corresponds to the weight of a constant input value
+ - the activation function, which defines the output value corresponding to the result of the summation
+
+Note that the weight of any connection can also be negative.
 
 <p align="center">
   <img src="https://github.com/smlacava/Athena/blob/master/docs/neural_network/Perceptron.png" width="1000" title="hover text">
 </p>
 
+So, the problem of training consists in assigning the appropriate weights to the connections between the perceptron and each feature: the weights are initially assigned randomly and, for each training sample, if it generate a wrong classification result, the weights are modified following a learning rule and updated, proportionally to a learning rate which stabilizes the process.
+
+This process is iterated until all points are correctly classified, if the samples are linearly separable (otherwise, until the minimum possible error is reached).
+
+<br>
+
+The classification phase consists, for any test sample, in multiply each feature's value for the corresponding weight and sum them, also considering the bias value, and assigning the class corresponding to the value resulting by the activation function.
 
 <br><br><br><br>
 
-## Random Forest classifier
+## Neural Network classifier
 
- <a href="https://link.springer.com/article/10.1023/A:1010933404324" onclick="window.open('https://web.archive.org/web/20160417030218/http://ect.bell-labs.com/who/tkh/publications/papers/odt.pdf');
-return true;">Random Forests</a> are a combination of tree predictors such that each tree depends on the values of a random vector sampled independently and with the same distribution for all trees in the forest. 
+The [**Neural Network**](https://cds.cern.ch/record/209675) classifier is a network of multiple perceptron.
 
-These decision trees are fitted with different sets, which can mean different samples (however belonging to the same overall training set) or different features.
+In these networks, there are input units, outputs units and often also units in the middle, called hidden units.
 
-In the classification step, each tree will classify any test sample, and the final class chosen by the Random Forest classifier can be decided in different ways.
+So, a perceptron can take as inputs the values of the features of the sample, or the output value of another perceptron, while the output can be the class label or a value used as input by other perceptrons.
 
-_Athena_ simply uses the majority rule to assign the final class label, which consists in assigning the most frequently predicted label.
+<br>
+
+A **feed-forward multi-layer** (**FF-ML**) architecture is composed by units arranged into layers: input layer (fictitious units corresponding to inputs), output layer (one unit for two-class problems) and one or more hidden layers.
+
+In these networks, there are no recurrent connections and  every hidden and output unit receives inputs only from units of the previous layer, and every input and hidden unit sends its output only to units in the next layer.
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/RF.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/neural_network/NN.png" width="1000" title="hover text">
 </p>
 
-This classifier tends to reduce the probability of overfitting respect to the Decision Tree classifier, and generally provides better performance.
+In these network, the error is propagated between the layers in order to update the weights in each perceptron.
+
+Furthermore, the dataset is subdivided into three subsets:
+ - The training set, which is used to train the model
+ - The validation set, which is used in order to tune some parameters of the model
+ - The test set, which is used to evaluate the performance
 
 <br><br><br><br>
 
-## The Random Forest classification step
+## The Neural Network classification step
 
-_Athena_ allows you to set some parameters of the classifier, such as the **number of repetitions** of the training-test cycle, the **number of trees** from which it is composed and the **fraction of resample** of the training samples to use in order to train each tree, or select the **default parameters** which will automatically be set by the toolbox (1000 repetitions, 7 trees and a fraction of resample value equal to 0.5, evaluated with a training-test split with a training fraction equal to 0.8).
-
-Here, you can also decide to try the Decision Tree classifier instead.
+_Athena_ allows you to set some parameters of the classifier, such as the **number of repetitions** of the training-test cycle, the **number of hidden layers** from which it is composed and the **validation function**, or select the **default parameters** which will automatically be set by the toolbox (1000 repetitions, 10 hidden layers and a validation fraction equal to 0.2, evaluated with a training-test split with a training fraction equal to 0.5).
 
 Furthermore, you have to select one of the [evaluation methods](https://github.com/smlacava/Athena/wiki/Evaluation-methods).
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/Random-Forest.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/neural_network/Neural_Network.png" width="1000" title="hover text">
 </p>
 
 You can also choose to reduce the used features through a [**PCA**](https://github.com/smlacava/Athena/wiki/Principal-Component-Analysis), which analysis result will however be shown before starting the classification repetitions.
 
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/pca.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/neural_network/pca.png" width="1000" title="hover text">
 </p>
 
 After all the repetitions will be finished, inside your main data directory will be created, inside a _Classification_ folder, a file which contains all the used parameters and the performance.
@@ -67,13 +88,13 @@ After all the repetitions will be finished, inside your main data directory will
 The **confusion matrix**, with the resulting average accuracy value, will be showed in a figure.
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/confusion_matrix.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/neural_network/confusion_matrix.png" width="1000" title="hover text">
 </p>
 
 Also the **ROC** curve will be shown with the corresponding **AUC** value.
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/roc.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/neural_network/roc.png" width="1000" title="hover text">
 </p>
 
 Finally, you can repeat it by changing the parameters or the evaluation method, or you can return to the [classifiers](https://github.com/smlacava/Athena/wiki/Classification) list.
