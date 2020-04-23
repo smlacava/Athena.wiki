@@ -74,7 +74,7 @@ In addition to the accuracy value and the generalization error, it may be useful
 For example, sometimes it is necessary to identify the accuracy related to the single classes, and in this case the **confusion matrix** is used
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/confusion_matrix.jpg" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/tree/master/docs/random_forest/confusion_matrix.png" width="1000" title="hover text">
 </p>
 
 This matrix represents the accuracy and the error on the single classes, expressed by the number of correctly classified and misclassified samples related to the class, respectively, or their fraction over the overall number of sampes belonging to the specified class.
@@ -87,3 +87,20 @@ If these values are considered as fractions, in a 2-classes problem, they also e
  - **FPR** (**False Positive Rate**): it is the fraction of false positives (classiﬁed as positive even if belonging to the negative class)
  - **FNR** (**False Negative Rate**): it is the fraction of false negatives (classiﬁed as negative even if belonging to the positive class)
 
+<br><br><br><br>
+
+## ROC curve and AUC value
+
+The **ROC** (**Receiver Operating Characteristic**) curve is a graphic representation of the TPR value compared to the FPR value at some classiﬁcation thresholds.
+
+Since the TPR (used as y axis) defines how many correct positive results occur among all positive samples available during the test, while the FPR (used as x axis) defines how many incorrect positive results occur among all negative samples available during the test, this curve represents the relative trade-offs between benefits (true positives) and costs (false positives). 
+
+To have an idea of how "good" is a ROC curve, the 45 degrees line from the coordinates (0, 0) to the coordinates (1, 1) represents the ROC curve of a purely random classification, while the best possible prediction method would yield a point in the upper left corner or coordinate (0,1) of the ROC space (no false negatives and no false positives), which represents a perfect classification. 
+
+So, the goodness of this curve can be evaluated by computing the area underneath it, and this value is called **AUC** (**Area Under the Curve**) value.
+
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/tree/master/docs/random_forest/roc.png" width="1000" title="hover text">
+</p>
+
+This curve is very important, for example, in medical diagnosis and in biometric applications.
