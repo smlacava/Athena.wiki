@@ -33,7 +33,9 @@ Now you can push the _Next >_ button and go to watch your signals.
 
 # <span style="color:blue">Display the signals</span>
 
-In the following interface you can watch the first of the signals' power spectrum of the files contained in your data directory.
+In the following interface you can watch the first of the signals' power spectrum related to the data files contained in your data directory.
+
+Here, you can see the power spectrum, initially of the first location, plotted in a semilogaritmic plane, where the _x_ axis represents the frequency values (in Hz), while the _y_ axis represents the power values (in dB, equal to ten times the logarithm to base 10 of the power value, so *10\*log(P)*).
 
 <p align="center">
   <img src="https://github.com/smlacava/Athena/blob/master/docs/spectrum_mode/spectrum.png" width="1000" title="hover text">
