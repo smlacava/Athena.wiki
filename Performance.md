@@ -81,7 +81,9 @@ This matrix represents the accuracy and the error on the single classes, express
 
 <br>
 
-If these values are considered as fractions, they also express other commonly evaluated measures:
+If these values are considered as fractions, in a 2-classes problem, they also express other commonly evaluated measures:
+ - **TPR** (**True Positive Rate**): it is the fraction of positive class samples correctly classiﬁed (also called **sensitivity**)
+ - **TNR** (**True Negative Rate**): it is the fraction of negative class samples correctly classiﬁed (also called **speciﬁcity**)
+ - **FPR** (**False Positive Rate**): it is the fraction of false positives (classiﬁed as positive even if belonging to the negative class)
+ - **FNR** (**False Negative Rate**): it is the fraction of false negatives (classiﬁed as negative even if belonging to the positive class)
 
-
-1. TPR (True Positive Rate): it is the fraction 
