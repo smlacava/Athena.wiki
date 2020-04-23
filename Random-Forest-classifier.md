@@ -17,13 +17,13 @@ The final nodes (the nodes not connected to following nodes) are called **leaf n
 
 The first node, which represent the first test, is called **root** node.
 
-<br>
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/DT.png" width="1000" title="hover text">
+</p>
 
 However, before the classification step, the Decision Tree classifier have to be built.
 
 A training set is used in order to fit a Decision Tree classifier, and the algorithm simply consist in identify the better split value on the better feature to split (the one which is able to better discriminate between the classes), splitting the data based on the result of the test and repeat it for each nodes until samples belonging to only one class are present on a node, or until this path is **pruned** (in this case will be used the majority rule on the node) in order to prevent overfitting or in case of reaching a maximum depth value.
-
-<br>
 
 Now, the classification step only consists in applying these tests on each test sample, which will reach a leaf node and it will be so classified.
 
@@ -40,7 +40,9 @@ In the classification step, each tree will classify any test sample, and the fin
 
 _Athena_ simply uses the majority rule to assign the final class label, which consists in assigning the most frequently predicted label.
 
-<br>
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/RF.png" width="1000" title="hover text">
+</p>
 
 This classifier tends to reduce the probability of overfitting respect to the Decision Tree classifier, and generally provides better performance.
 
