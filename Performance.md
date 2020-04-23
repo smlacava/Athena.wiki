@@ -74,7 +74,7 @@ In addition to the accuracy value and the generalization error, it may be useful
 For example, sometimes it is necessary to identify the accuracy related to the single classes, and in this case the **confusion matrix** is used
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/tree/master/docs/random_forest/confusion_matrix.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/classification/confusion_matrix.png" width="1000" title="hover text">
 </p>
 
 This matrix represents the accuracy and the error on the single classes, expressed by the number of correctly classified and misclassified samples related to the class, respectively, or their fraction over the overall number of sampes belonging to the specified class.
@@ -99,8 +99,22 @@ To have an idea of how "good" is a ROC curve, the 45 degrees line from the coord
 
 So, the goodness of this curve can be evaluated by computing the area underneath it, and this value is called **AUC** (**Area Under the Curve**) value.
 
+<br>
+
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/tree/master/docs/random_forest/roc.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/classification/roc.png" width="1000" title="hover text">
 </p>
 
 This curve is very important, for example, in medical diagnosis and in biometric applications.
+
+<br><br><br><br>
+
+## The rejection option
+
+The **rejection option** allows to reject the samples which the classifier in not able to classify as belonging to any class with a probability value higher than a threshold value.
+
+In particular, since for any sample, a classifier is able to assign a score which identify the probabily that it belongs to a specific class, the reject option is implemented as a simple check on the scores given for any class label by the classifier to the sample: if the higher score is lower than the chosen rejection threshold, this sample is simply rejected and its classification is not considered in the performance evaluation.
+
+However, _Athena_ will show also the statistics about the rejections if this option is used.
+
+Note that in a binary classification a value of the rejection threshold lower than or equal to 0.5 looses its meaning: the higher probability score of a sample will be at least equal to 0.5 (it will have at minimum the 50% of probability to belong to the most likely class).
