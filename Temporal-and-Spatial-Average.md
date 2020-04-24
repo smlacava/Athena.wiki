@@ -87,6 +87,3 @@ Furthermore, if a _Subjects.mat_ data file is in your main data directory, it wi
 When you finished to compute the averages and the groupings, you can go further and compute your [analysis](https://github.com/smlacava/Athena/wiki/Analysis), [extract another measure](https://github.com/smlacava/Athena/wiki/Measure-Extraction) or go to [the first Athena's interface](https://github.com/smlacava/Athena/wiki/Athena) to follow other modalities.
 
 Note that you can return to the _Measure Extraction_ step also by clicking on the white _Measure Extraction_ button located at the bottom of the interface.
-***
-
-***
