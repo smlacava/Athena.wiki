@@ -69,10 +69,14 @@ So, you can insert the name of the subjects' matrix through the text box, or by 
 If you have not a subjects matrix, the toolbox will help you to generate it by pressing the _SUB_ button.
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/Average/sub_button.png" width="1000" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/Average/table.png" width="1000" title="hover text">
 </p>
 
 It will be opened another interface where you can see the subjects' list: here you only need to select the subjects belonging to the second group and, by clicking on the _SAVE_ button, a subjects' matrix will be saved on the main data directory, allowing to use it in studying other measures also.
+
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/Average/sub_button.png" width="1000" title="hover text">
+</p>
 
 Now, you can _Exit_ from this interface and return to the main _Temporal and Spatial average_ interface and compute the average: the _Subjects_' matrix will be automatically recognized and used in the following computation.
 
