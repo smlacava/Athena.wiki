@@ -9,4 +9,8 @@ Currently, _Athena_ is able to manage the following file formats which can be pr
 
 <br><br>
 
+The data files can be inside a single directory or each inside a its directory, but in this case it is necessary to use the path of the directory which contains all these directories as directory path in the various steps.
+
+<br><br>
+
 The subjects' file and the locations' file are currently usable as **mat** files which can be numeric matrixes, string matrixes or cell matrixes.
