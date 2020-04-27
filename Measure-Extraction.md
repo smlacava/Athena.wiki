@@ -129,7 +129,7 @@ Note that the connectivity measure are [filtered](https://github.com/smlacava/At
 
 <br><br><br><br>
 
-The **PLV* (phase locking value) is a functional connectivity metric that depends on the instantaneous phase of the signals. 
+The **PLV** (phase locking value) is a functional connectivity metric that depends on the instantaneous phase of the signals. 
 
 This measure evaluates the difference between the istantaneous phases of the signals of two different locations, and assume them as functionally connected if this difference remains more or less constant.
 
