@@ -151,7 +151,7 @@ As **aperiodic** measures, this toolbox is able to extract [the **Exponent** and
 
 These measures are aperiodic background parameters of the signal spectrum, arrhytmic components which reflect its 1/f activity.
 
-In particular, the Offset represents the y-intercept of the model fit, while the Exponent is the exponent χ in the 1/f^χ formulation (it is equivalent to the slope of a linear fit in the log-log space, with a sign flip).
+In particular, the Offset represents the y-intercept of the model fit, while the Exponent is the exponent χ in the 1/f<sup>χ</sup> formulation (it is equivalent to the slope of a linear fit in the log-log space, with a sign flip).
 
 These measures are extracted in a single frequency band (so, if you insert more than 2 cut frequencies, the toolbox will evaluate them in a single frequency band between the lower and the higher cut frequency).
 
