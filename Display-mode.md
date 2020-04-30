@@ -102,7 +102,7 @@ You can always change the cut frequencies and, when you switch from a subject to
 
 ## <span style="color:blue"></span>
 
-Moreover, in this interface you have the possibility to re-reference your signal.
+Moreover, in this interface you have the possibility to **re-reference** your signal.
 
 <p align="center">
      <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/referencing.png" width="1000" title="hover text">
