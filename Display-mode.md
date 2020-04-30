@@ -102,6 +102,22 @@ You can always change the cut frequencies and, when you switch from a subject to
 
 ## <span style="color:blue"></span>
 
+Moreover, in this interface you have the possibility to re-reference your signal.
+
+<p align="center">
+     <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/referencing.png" width="1000" title="hover text">
+</p>
+
+You can choose to select a location as reference and, inthis case, _Athena_ subtracts the time series value to the time series of each location, computing it for each sample.
+
+You can also choose to use as reference the average related to some locations, by selecting the wished locations, and the overall average, by selecting the last element of the list, named "Average".
+
+<p align="center">
+     <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/ref_select.png" width="1000" title="hover text">
+</p>
+
+## <span style="color:blue"></span>
+
 Once the visual inspection is finished, you can extract and **save** a segment of the signal, choosing the starting time and the amount of time to save.
 
 The interface will show you the initial instant of time and the final one through a black and a red vertical line, respectively, to facilitate you.
