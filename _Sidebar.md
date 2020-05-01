@@ -13,6 +13,7 @@
      - [U Test](https://github.com/smlacava/Athena/wiki/U-Test)
      - [Measures correlation](https://github.com/smlacava/Athena/wiki/Measures-correlation)
      - [Index correlation](https://github.com/smlacava/Athena/wiki/Index-correlation)
+     - [Histogram analysis](https://github.com/smlacava/Athena/wiki/Histogram-analysis)
    - [**Classification**](https://github.com/smlacava/Athena/wiki/Classification)
      - [Random Forest classifier](https://github.com/smlacava/Athena/wiki/Random-Forest-classifier)
      - [Neural Network classifier](https://github.com/smlacava/Athena/wiki/Neural-Network-classifier)
