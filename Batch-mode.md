@@ -22,6 +22,8 @@ Furthermore,you will be able to make the study, using the same parameters, for a
  - **RF_MinimumClassExamples** and **NN_MinimumClassExamples**, which allow you to set the minimum number of samples required in the randomly selected training dataset in both classifiers (1 by default)
  - **RF_Rejection** and **NN_Rejection**, which allow to set the minimum threshold value of probability of the most likely class (if the probability which a sample belongs to a class is less than this value for each class, the sample is simply rejected), and take a value between 0 and 1
 
+The batch mode allows also to set the number of bins to use in the histogram analysis (high, medium and low values are permitted).
+
 However, the order of the parameters is not important: the file reader of _Athena_ will only search for the parameter name in order to set its value.
 
 Note that you can generally set a number or a string as value of a parameter, but there are some parameters in which you have to insert more values, such as **cf** (which represents the _cut frequencies_), **totBand** (which represents the list of cut frequencies of the total frequency bad, it is only used in the PSDr extraction), the **measures** field (which represents the list of the measures to extract and study) and the fields relative to the _spatial parameters_: in these cases you have to leave an _empty space_ (with the _space bar_ on your keyboard) between two inserted elements.
