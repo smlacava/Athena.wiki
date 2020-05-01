@@ -6,6 +6,8 @@
 Currently, _Athena_ is able to manage the following file formats which can be processed as time series:
  - **EDF** (European Data Format) files, a standard file format designed for exchange and storage of medical time series, read through the [Brett Shoelson](https://www.mathworks.com/matlabcentral/fileexchange/31900-edfread)'s function
  - **mat** files, which can be matrixes (in this case, the locations' file will be required during the _temporal and spatial average_ step) or structures which can be contain a data matrix, the sampling frequency and the locations' list
+ - **txt** files, which are text files in which the values of the signals are separated by a space, and in each row can be represented all the samples of a single location or the sample of all locations at a given instant
+ - **csv** (comma-separated values) files, in which the values are separated by a comma, and can be disposed in the same way as the txt files
 
 <br><br>
 
