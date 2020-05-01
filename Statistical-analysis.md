@@ -16,6 +16,9 @@ Currently, you can execute:
  - [Measures correlation](https://github.com/smlacava/Athena/wiki/Measures-correlation), where you can verify if there is any relationship between two different measures, or between different parameters of the same measure
 
  - [Index correlation](https://github.com/smlacava/Athena/wiki/Index-correlation), where you can verify if there is any relationship between a measure and an external index
+ 
+ - [Histogram analysis](https://github.com/smlacava/Athena/wiki/Histogram-analysis), where you can observe and compare the histogram of the distributions of a measure of the two groups of subjects
+
 
 <p align="center">
   <img src="https://github.com/smlacava/Athena/blob/master/docs/statistical_analysis/help.png" width="1000" title="hover text">
