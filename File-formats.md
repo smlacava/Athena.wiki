@@ -8,6 +8,7 @@ Currently, _Athena_ is able to manage the following file formats which can be pr
  - **mat** files, which can be matrixes (in this case, the locations' file will be required during the _temporal and spatial average_ step) or structures which can be contain a data matrix, the sampling frequency and the locations' list
  - **txt** files, which are text files in which the values of the signals are separated by a space, and in each row can be represented all the samples of a single location or the sample of all locations at a given instant
  - **csv** (comma-separated values) files, in which the values are separated by a comma, and can be disposed in the same way as the txt files
+ - **xls** and **xlsx** files, in which the data is in Microsoft Excel's spreadsheets
 
 <br><br>
 
