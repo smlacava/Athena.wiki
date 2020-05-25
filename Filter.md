@@ -5,4 +5,9 @@
 
 _Athena_ bandpass filters data using two-way least-squares FIR (Finite Impulse Response) filtering, which order is computed as 3 times the ratio between the sampling frequency and the minimum cut frequency of the frequency band in which the signal has to be filtered, rounded to the nearest integer towards zero.
 
-[This filter is based on a standard MATLAB filter.](https://www.mathworks.com/help/signal/ref/filtfilt.html)
+This filter is zero-phase, so it has zero phase distortion.
+
+Note that data is filtered in both the forward and reverse directions, so the resulting filter order is doubled.
+
+
+This filter is based on a standard [window-based MATLAB filter](https://www.mathworks.com/help/signal/ref/fir1.html) and a standard [zero-phase digital MATLAB filtering process](https://www.mathworks.com/help/signal/ref/filtfilt.html).
