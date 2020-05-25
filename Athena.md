@@ -18,6 +18,7 @@ Here, you can switch between the various modalities,which allow to choose to fol
 - The [**spectrum mode**](https://github.com/smlacava/Athena/wiki/Spectrum-mode) allows you to investigate on the power spectrum, for each subject and related to every location, 
   and to verify eventual significant variations during the time
 
+You can also go to the [**Utility**](https://github.com/smlacava/Athena/wiki/Utility) section, in which you can take advantage of some useful features, such as decompressing files, segmenting signals and extracting data.
 
 If you forget the meaning of a step or do not know how to choose between the various possibilities, you can pass the cursor of your mouse on the buttons related to them and you will be shown a *tooltip* related to it.
 
