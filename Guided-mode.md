@@ -10,4 +10,6 @@ In each step there will be a **logo** button, which will open the page of this w
 
 Furthermore, you can pass the cursor of your mouse on the various elements of each interface to read the **tooltip** related to it.
 
+This mode also provides the [**history of the commands**](https://github.com/smlacava/Athena/wiki/Command-History) executed on the Matlab workspace.
+
 Now you can start your study and [**extract a measure**](https://github.com/smlacava/Athena/wiki/Measure-Extraction) to analyze, or go back to the [initial interface](https://github.com/smlacava/Athena/wiki/Athena) and use another modality.
