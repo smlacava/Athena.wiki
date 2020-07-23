@@ -12,4 +12,4 @@ It will be also shown the arguments used as parameters of the function, allowing
 
 In order to use the commands directly through the Athena_history cell array, without any copy-and-paste manual operation, it is possible to use the [**eval command**](https://it.mathworks.com/help/matlab/ref/eval.html), using the index related to the desired command:
 
-**eval(Athena_history{index})**
+  **eval(Athena_history{index})**
