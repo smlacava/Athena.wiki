@@ -43,7 +43,9 @@ You can also choose if you want to consider all the values relative to all the s
   <img src="https://github.com/smlacava/Athena/blob/master/docs/classification/merging.png" width="1000" title="hover text">
 </p>
 
-Now, you can _RUN_ the creation of the dataset and press the _Classification >_ button in order to go on and select the wished classifier.
+Now, you can _RUN_ the creation of the dataset, and on this one you can perform a **PCA** (**Principal Component Analysis**) in order to reduce the number of features: _Athena_ will show you the resulting graph, and then you can select a percentage of the whole variability of the dataset, in order to select enough features to obtain it and create the final dataset with them.
+
+After this operation (or after you jumped it), you can press the _Classification >_ button in order to go on and select the wished classifier.
 
 <br><br><br><br>
 
