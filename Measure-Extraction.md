@@ -145,7 +145,9 @@ The **coherence** evaluates similarity in the frequency domain, verifying how si
 
 Its value is directly proportional to the similarity level, so that two identical signals will have a coherence value equal to 1, while two completely independent time series will have a coherence value of 0.
 
-Volume conduction results in high coherence values, especially for electrodes that are close to each other. 
+As the PLV, the Volume conduction impacts also the coherence, and in particular it results in high values of this measure, especially for closer electrodes. 
+
+Furthermore, (coherence can be affected by the smplitude covatiation of the signals)[https://pubmed.ncbi.nlm.nih.gov/10619414/], increasing its value as the amplitude covariance increases.
 
 
 <br><br><br><br>
