@@ -139,9 +139,13 @@ Due to its nature, this measure results to be very influenced by the Volume cond
 
 <br><br><br><br>
 
-The **PLI** (phase lag index) is a functional connectivity metric which disregards phase locking that is centered around 0  phase difference, in order to exclude Volume conduction effects.
+The **PLI** (phase lag index) is a measure of the asymmetry related to the distributions of the phase differences between two signals, and it reflects the coupling between these time series, searching for a constant phase delay in the asymmetry of the instantaneous phase differences.
 
-For this reason, the PLI generally results less correlated to the power measures than the PLV.
+Disregarding phase locking that is centered around 0  phase difference, the computation of this measure excludes Volume conduction effects and results to be generally less correlated to the power measures than other measures such as the PLV.
+
+This index can assume values between 0 and 1, indicating no interaction and maximum interaction, respectively. 
+
+A pitfall of this measure is that it may often [miss true connections, for example due to small lags or frequency non-stationarities](https://pubmed.ncbi.nlm.nih.gov/25234308/).
 
 <br><br><br><br>
 
