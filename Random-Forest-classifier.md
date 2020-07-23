@@ -60,13 +60,6 @@ Furthermore, you have to select one of the [evaluation methods](https://github.c
   <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/Random-Forest.png" width="1000" title="hover text">
 </p>
 
-You can also choose to reduce the used features through a [**PCA**](https://github.com/smlacava/Athena/wiki/Principal-Component-Analysis), which analysis result will however be shown before starting the classification repetitions.
-
-
-<p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/random_forest/pca.png" width="1000" title="hover text">
-</p>
-
 After all the repetitions will be finished, inside your main data directory will be created, inside a _Classification_ folder, a file which contains all the used parameters and the performance.
 
 The **confusion matrix**, with the resulting average accuracy value, will be showed in a figure.
