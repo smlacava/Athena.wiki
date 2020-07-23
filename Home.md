@@ -46,7 +46,8 @@ The measures extractably by ATHENA can be divided in:
   - **PLI** (Phase Lag Index)
   - **PLV** (Phase Locking Value)
   - **AEC** (Amplitude Envelope Correlation)
-  - **corrected AEC** (Amplitude Envelope Correlation)
+  - **Corrected AEC**
+  - **Coherence** 
 - *Power measures*
   - **relative PSD** (Power Spectral Density) 
 - *Background measures*
