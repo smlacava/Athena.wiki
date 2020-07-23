@@ -8,7 +8,7 @@ automatically extract commonly analyzed measures, used to study neural time seri
 These measures, which can be connectivity, power or background measures, can be studied through this toolbox, through correlation and 
 statistical analysis.
 
-The *pipeline* followed by this toolbox is easy and repetible.
+The *pipeline* followed by this toolbox is easy and repetible, thanks to its graphic interface, which drives the user through the various steps with the help of various tooltips and the help button, the possibility to save automatically the results without wasting time in manual operations, and the command history which allows to repeat each operation without the necessity to use the interface and to implement them in external scripts.
 It is possible to choose between a guided or a batch mode:
 - The guided mode drives the user throw all the steps which compose the pipeline, allowing him to change parameters during the study
 - The batch mode allows the user to compute the entire study automatically, chosing all the parameters before starting it
