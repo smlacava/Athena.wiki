@@ -129,13 +129,17 @@ Note that the connectivity measure are [filtered](https://github.com/smlacava/At
 
 <br><br><br><br>
 
-The **PLV** (phase locking value) is a functional connectivity metric that depends on the instantaneous phase of the signals. 
+The **PLV** (phase locking value) is a functional connectivity metric that depends on the instantaneous phase of the signals, and it is used in order to investigate on long range synchronization changes inducted by the neural activity.
 
 This measure evaluates the difference between the istantaneous phases of the signals of two different locations, and assume them as functionally connected if this difference remains more or less constant.
 
+In particular, PLV represents the absolute value of the averaged phase difference between two signals, and the result of the related computation can be normalized in order to obtain a value in the range between 0 and 1, which represents respectively no interaction and maximum interaction.
+
+Due to its nature, this measure results to be very influenced by the Volume conduction.
+
 <br><br><br><br>
 
-The **PLI** (phase lag index) is a functional connectivity metric which disregards phase locking that is centered around 0  phase difference, in order to exclude volume conduction effects.
+The **PLI** (phase lag index) is a functional connectivity metric which disregards phase locking that is centered around 0  phase difference, in order to exclude Volume conduction effects.
 
 For this reason, the PLI generally results less correlated to the power measures than the PLV.
 
