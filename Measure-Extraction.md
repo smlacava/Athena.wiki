@@ -123,7 +123,7 @@ Furthermore, this measure is estimed through the [**Welch's method**](https://ie
 
 ##
 
-As **connectivity** measures, you can extract the [**PLV**](https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C) (phase locking value), the [**PLI**](https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.20346) (phase lag index), the [**AEC**](https://doi.org/10.1038/nn.3101) (amplitude envelope correlation) and the [**corrected AEC**](https://doi.org/10.1038/nn.3101) (**AECc**, or orthogonalized AEC, AECo).
+As **connectivity** measures, you can extract the [**PLV**](https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C) (phase locking value), the [**PLI**](https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.20346) (phase lag index), the (**coherence**)[], the [**AEC**](https://doi.org/10.1038/nn.3101) (amplitude envelope correlation) and the [**corrected AEC**](https://doi.org/10.1038/nn.3101) (**AECc**, or orthogonalized AEC, AECo).
 
 Note that the connectivity measure are [filtered](https://github.com/smlacava/Athena/wiki/filter) before the extraction of the measure.
 
@@ -138,6 +138,15 @@ This measure evaluates the difference between the istantaneous phases of the sig
 The **PLI** (phase lag index) is a functional connectivity metric which disregards phase locking that is centered around 0  phase difference, in order to exclude volume conduction effects.
 
 For this reason, the PLI generally results less correlated to the power measures than the PLV.
+
+<br><br><br><br>
+
+The **coherence** evaluates similarity in the frequency domain, verifying how similar are the power spectra of two different signals.
+
+Its value is directly proportional to the similarity level, so that two identical signals will have a coherence value equal to 1, while two completely independent time series will have a coherence value of 0.
+
+Volume conduction results in high coherence values, especially for electrodes that are close to each other. 
+
 
 <br><br><br><br>
 
