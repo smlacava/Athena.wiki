@@ -155,7 +155,7 @@ Its value is directly proportional to the similarity level, so that two identica
 
 As the PLV, the Volume conduction impacts also the coherence, and in particular it results in high values of this measure, especially for closer electrodes. 
 
-Furthermore, (coherence can be affected by the amplitude covatiation of the signals)[https://pubmed.ncbi.nlm.nih.gov/10619414/], increasing its value as the amplitude covariance increases.
+Furthermore, [coherence can be affected by the amplitude covatiation of the signals](https://pubmed.ncbi.nlm.nih.gov/10619414/), increasing its value as the amplitude covariance increases.
 
 
 <br><br><br><br>
