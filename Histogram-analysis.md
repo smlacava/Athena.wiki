@@ -20,9 +20,13 @@ After the measure, you have to select the frequency band and what kind of spatia
  - **Global**, to study the overall measure value
 
 After that, you have to select the spatial location and the wished resolution, between:
- - **high**, to use 30 bins
- - **medium**, to use 10 bins
- - **low**, to use 5 bins
+ - **30**, to use 30 bins
+ - **10**, to use 10 bins
+ - **5**, to use 5 bins
+ - **Scott**, to use the [Scott’s rule](https://academic.oup.com/biomet/article-abstract/66/3/605/232642?redirectedFrom=fulltext) (it is optimal if the data is close to being normally distributed, but is also appropriate for most other distributions)
+ - **FD**, to use the [Freedman-Diaconis rule](https://link.springer.com/article/10.1007/BF01025868) (it is less sensitive to outliers in the data, and may be more suitable for data with heavy-tailed distributions)
+However, in the last two cases, the edges of the bins will be computed on the overall distribution of the two analyzed groups (if both are present).
+
 Now, you can run your analysis through the _OK_ button.
 
 <p align="center">
