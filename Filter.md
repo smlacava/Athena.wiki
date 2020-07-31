@@ -11,3 +11,20 @@ Note that data is filtered in both the forward and reverse directions, so the re
 
 
 This filter is based on a standard [window-based MATLAB filter](https://www.mathworks.com/help/signal/ref/fir1.html) and a standard [zero-phase digital MATLAB filtering process](https://www.mathworks.com/help/signal/ref/filtfilt.html).
+
+##
+
+_Athena_ allows also to utilize **custom filters**, whenever a filtering operation is needed (such as in extracting connectivity measures).
+
+Every custom filter function's interface need to be in the following format:
+
+__**smoothdata = custom_filter(data, fs, fmin, fmax)**__
+
+Where:
+ - **data** is the (channels x time samples) data matrix 
+ - **fs** is the sample frequency
+ - **fmin** is the lower cut frequency of the band to extract
+ - **fmax** is the higher cut frequency
+ - **smoothdata** is the filtered data matrix (channels x time samples)
+
+The file which contains the filtering function needs to have the same name of the function itself.
