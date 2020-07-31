@@ -18,7 +18,7 @@ _Athena_ allows also to utilize **custom filters**, whenever a filtering operati
 
 Every custom filter function's interface need to be in the following format:
 
-__**smoothdata = custom_filter(data, fs, fmin, fmax)**__
+**smoothdata = custom_filter(data, fs, fmin, fmax)**
 
 Where:
  - **data** is the (channels x time samples) data matrix 
