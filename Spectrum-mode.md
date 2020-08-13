@@ -104,6 +104,19 @@ Finally, if you need some information can always use the **help button**, which 
 </p>
 
 ## <span style="color:blue"></span>
+<br><br><br><br>
+
+## Power estimation
+
+The power spectra are computed through the [**Welch's power**](https://ieeexplore.ieee.org/document/1161901) because of its advantaged with respect the **FFT** (**Fast Fourier Transform**).
+
+Essentially, this method slices the original signal in several windows, which can be overlapped or non-overlapped, and averages the spectra of these.
+
+This Welch's method is able to smooth over non-systematic noise, so it shows more *robustness to noise* than the FFT, and it is also *less sensitive to some non-stationarities*, even if it has a *reduced spectral precision*.
+
+<br><br><br><br>
+
+## Ready to go?
 
 When you have finished analyzing visually the power spectra, you can immediately start to perform a study with the pipeline offered by _Athena_, or perhaps continue the visual analysis in the frequency domain.
 
