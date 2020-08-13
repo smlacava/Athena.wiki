@@ -176,6 +176,16 @@ These measures are extracted in a single frequency band (so, if you insert more 
 
 <br><br><br><br>
 
+## Power estimation
+
+During the extraction of the *aperiodic measures* and of the *relative PSD*, the power spectra of the signals are computed through the [**Welch's power**](https://ieeexplore.ieee.org/document/1161901) because of its advantaged with respect the **FFT** (**Fast Fourier Transform**).
+
+Essentially, this method slices the original signal in several windows, which can be overlapped or non-overlapped, and averages the spectra of these.
+
+This Welch's method is able to smooth over non-systematic noise, so it shows more *robustness to noise* than the FFT, and it is also *less sensitive to some non-stationarities*, even if it has a *reduced spectral precision*.
+
+<br><br><br><br>
+
 # <span style="color:black">The next step</span>
 
 At the end of the extraction, a subfolder with the name of the measure will be created inside the data directory: it will contain a data file for every subject, with the selected measure extracted for each frequency band and for all the locations, and a text file which contains information about the used parameters.
