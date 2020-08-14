@@ -65,4 +65,12 @@ The variance is the expectation of the squared deviation of a random variable fr
 
 It can be obtained by summing the square of each difference between the elements of the vector and the mean of the whole vector, then dividing the resulting value by the number of elements of the vector itself.
 
-Taking as example the vector [1, 4, 7, 8, 9] with its previously computed mean value equal to 5.8, the variance can be computed by obtaining the vector of values resulting by the subtraction of the mean from each elements ([-4.8,-1.8, 1.2, 2.2, 3.2]), squaring them ([23.04, 3.24, 1.44, 4.84, 10.24]), summing them (
+Taking as example the vector [1, 4, 7, 8, 9] with its previously computed mean value equal to 5.8, the variance can be computed by obtaining the vector of values resulting by the subtraction of the mean from each elements ([-4.8,-1.8, 1.2, 2.2, 3.2]), squaring them ([23.04, 3.24, 1.44, 4.84, 10.24]), summing them (42.8) and finally dividing this value for the number of elements (42.8/5), obtaining 8.56.
+
+<br><br><br><br>
+
+## The kurtosis
+
+<br><br><br><br>
+
+## The skewness
