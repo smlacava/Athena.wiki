@@ -19,6 +19,8 @@ Currently, you can execute:
  
  - [Histogram analysis](https://github.com/smlacava/Athena/wiki/Histogram-analysis), where you can observe and compare the histogram of the distributions of a measure of the two groups of subjects
 
+ - [Descriptive Statistics](https://github.com/smlacava/Athena/wiki/Histogram-statistical-analysis), where you can evaluate some statistical values such as the mean, the variance and the kurtosis
+
 
 <p align="center">
   <img src="https://github.com/smlacava/Athena/blob/master/docs/statistical_analysis/help.png" width="1000" title="hover text">
