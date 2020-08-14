@@ -35,3 +35,34 @@ The following paragraphs will give some explaination about the computed values, 
 Also known as _expected value_, the **mean** is the central tendency of a distribution. Here, it is essentially computed as the average of the values related to the data vector, obtained from the data matrix realted to a measure, selecting the frequency band and the location.
 
 The **maximum value** is the higher value of the elements of this vector, while the **minimum value** is the lower one.
+
+Taking as example a vector of five elements:
+
+[1, 4, 7, 8, 9]
+
+The sum of its 5 elements is 29, so its mean is 29 / 5 = 5.8, while the maximum value is 9 and the minimum value is 1.
+
+<br><br><br><br>
+
+## The median
+The median is a value separating the lower half from the higher one of the data vector, in this case. 
+
+Taking as example a vector with an _odd_ number of _ordered_ elements:
+
+[1, 4, 7, 8, 9]
+
+The median value is the "middle" value, so 7 in this case.
+
+If the vector has instead _even_ elements, the median is composed as the mean of the two "middle" elements (for example, the median value of the vector [1, 4, 7, 8, 9, 9] is 7.5).
+
+The basic advantage of the median compared to the mean is that it is not skewed so much by outliers ("atypical" values), and so it may give a better idea of a "typical" value. 
+
+<br><br><br><br>
+
+## The variance
+
+The variance is the expectation of the squared deviation of a random variable from its mean value, so it gives an idea of how much the elements are spread out from their mean value.
+
+It can be obtained by summing the square of each difference between the elements of the vector and the mean of the whole vector, then dividing the resulting value by the number of elements of the vector itself.
+
+Taking as example the vector [1, 4, 7, 8, 9] with its previously computed mean value equal to 5.8, the variance can be computed by obtaining the vector of values resulting by the subtraction of the mean from each elements ([-4.8,-1.8, 1.2, 2.2, 3.2]), squaring them ([23.04, 3.24, 1.44, 4.84, 10.24]), summing them (
