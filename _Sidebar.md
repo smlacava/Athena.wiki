@@ -2,6 +2,7 @@
  - [**The initial interface**](https://github.com/smlacava/Athena/wiki/Athena)
  - [**Display mode**](https://github.com/smlacava/Athena/wiki/Display-mode)
  - [**Spectrum mode**](https://github.com/smlacava/Athena/wiki/Spectrum-mode)
+ - [**Time-frequency mode**](https://github.com/smlacava/Athena/wiki/TF-mode)
  - [**Guided mode**](https://github.com/smlacava/Athena/wiki/Guided-mode)
    - [**Measure extraction**](https://github.com/smlacava/Athena/wiki/Measure-Extraction)
    - [**Temporal and Spatial average**](https://github.com/smlacava/Athena/wiki/Temporal-and-Spatial-Average)
