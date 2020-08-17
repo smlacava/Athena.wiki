@@ -17,6 +17,7 @@ Here, you can switch between the various modalities,which allow to choose to fol
   every subject
 - The [**spectrum mode**](https://github.com/smlacava/Athena/wiki/Spectrum-mode) allows you to investigate on the power spectrum, for each subject and related to every location, 
   and to verify eventual significant variations during the time
+- In the [**TF mode**](https://github.com/smlacava/Athena/wiki/Time-frequency-mode) you can perform the time-frequency analysis on your signals
 
 You can also go to the [**Utility**](https://github.com/smlacava/Athena/wiki/Utility) section, in which you can take advantage of some useful features, such as decompressing files, segmenting signals and extracting data.
 
