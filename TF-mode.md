@@ -8,6 +8,16 @@ The time-frequency analysis allows to study the time series as two-dimensional o
 
 In particular, this analysis may be useful to determine if there are changes in the frequency domain of the signal during the time, because the analysis computed in the [Spectrum-mode](https://github.com/smlacava/Athena/wiki/Spectrum-mode) is easily interpretable only for signals which are stationary during the analyzed time window (classical Fourier analysis assumes that signals are infinite in time or periodic), while they may change substantially during this time segment.
 
+<br><br>
+
+Here, it is possible to choose between the **logaritmic** and the **linear** frequency scale. 
+
+These representations are equivalent, and the related analysis give the same information, even if in general:
+ - The logaritmic scale allows to easier analyze the lower frequencies
+ - The linear scale allows to easier analyze the higher frequencies
+
+<br><br><br><br>
+
 #
 
 Now, you can start to anayze your signals, or return to the [**initial interface**](https://github.com/smlacava/Athena/wiki/Athena) in order to select other modes.
