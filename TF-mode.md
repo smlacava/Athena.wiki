@@ -16,6 +16,12 @@ These representations are equivalent, and the related analysis give the same inf
  - The logaritmic scale allows to easier analyze the lower frequencies
  - The linear scale allows to easier analyze the higher frequencies
 
+<br><br>
+
+By using the related function (through the **time_frequency_analysis.m** file), it is also possible to change the number of wavelet **cycles** to use in order mediate between the temporal and the spectral precision.
+
+In particular, increasing the number of cycles means a better spectral precision, but a worst temporal precision, so _Athena_ uses as tradeoff a variable number of cycles, of which it is possible to select the minimum (3 by default) and the maximum (10 by default).
+
 <br><br><br><br>
 
 #
