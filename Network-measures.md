@@ -73,7 +73,7 @@ Essentially, the node which shows an higher strenght (degree) value is the most 
 
 # Eigenvector Centrality
 
-The **eigenvector centrality** takes into consideration the importance of neighbours of a node in the network, giving each node a score which is proportional to the sum of the score of its neighbours. 
+The [**Eigenvector Centrality**](https://www.cambridge.org/core/journals/journal-of-economic-history/article/structure-of-the-american-economy-19191929-by-wassily-w-leontief-cambridge-harvard-university-press-1941-pp-xi-181-250/20B408C24833BC9443B8E0D51B643141) takes into consideration the importance of neighbours of a node in the network, giving each node a score which is proportional to the sum of the score of its neighbours. 
 
 In that sense, a node is important if it is linked to other important nodes.
 
@@ -91,7 +91,7 @@ In particular, its value correpsonds the fraction of all shortest paths in the n
 
 # Clustering Coefficient
 
-The **Clustering Coefficient** measures of the degree to which nodes in the network tend to cluster together.
+The [**Clustering Coefficient**](https://link.springer.com/article/10.1007%2FBF02289146) measures of the degree to which nodes in the network tend to cluster together.
 
 In particular, its value corresponds to the fraction of node’s neighbors that are neighbors of each other.
 
@@ -99,7 +99,7 @@ In particular, its value corresponds to the fraction of node’s neighbors that 
 
 # Katz Centrality
 
-The **Katz centrality** considert both the number of neighbours and the further connections of a node in the network, so it considers a node as important if it has universal connections to other nodes in the network. 
+The [**Katz centrality**](https://link.springer.com/article/10.1007%2FBF02289026) considert both the number of neighbours and the further connections of a node in the network, so it considers a node as important if it has universal connections to other nodes in the network. 
 
 This network measure considers also an **attenuation factor**, which has to be included between 0 and the inverse of the maximum eigenvalue of the adjacency matrix (for this reason. the fraction of this maximum value can be inserted as input, and the corresponding value will be automatically computed).
 
