@@ -9,6 +9,8 @@ In the **analysis** step's initial interface, you can select the studies you wan
 
 Currently, you can execute:
 
+ - [Network anaysis(https://github.com/smlacava/Athena/wiki/Network-measures, where you can compute some network metrics between on the connectivity measures
+
  - [Epochs analysis](https://github.com/smlacava/Athena/wiki/Epochs-analysis), where you can analyze the variation of a measure between the various epochs for the specified subject
 
  - [Scatter plot analysis](https://github.com/smlacava/Athena/wiki/Scatter-plot-analysis), where you can visually determine if there is any difference in a scatter plot between the two different groups in different measures and different spatial parameters
