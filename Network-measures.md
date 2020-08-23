@@ -10,12 +10,12 @@ In the **Network Measures** section, it is possible to compute some network metr
 Currently, you can compute:
 
  - **Betweenness Centrality**
- 
- - **Closeness Centrality**
 
  - **Clustering Coefficient**
 
  - **Eigenvector Centrality**
+
+ - **GeneRank Centrality**
 
  - **Katz Centrality**
 
@@ -53,4 +53,55 @@ These symmetry and zero-diagonal symmetry are the same as the matrix related to 
 
 <br><br><br><br>
 
+# Centrality measures
+
+The **centrality** of a given node represents its importance and influence in the network. 
+
+There are many different centrality measures, which can have different meanings, so it is necessary to identify the centrality measures which is the most appropriate for the analysis which has to be computed.
+
+<br><br><br><br>
+
+# Strength
+
+The Strength (Degree centrality) of a node in a given network is given by the its total degree.
+
+This network metric measures the ability of a node to communicate with other nodes in the same network.
+
+Essentially, the node which shows an higher strenght (degree) value is the most central node, and it is in that sense "_the most important node_".
+
+<br><br><br><br>
+
 # Betweenness Centrality
+
+
+<br><br><br><br>
+
+# Clustering Coefficient
+
+<br><br><br><br>
+
+# Eigenvector Centrality
+
+The **eigenvector centrality** takes into consideration the importance of neighbours of a node in the network, giving each node a score which is proportional to the sum of the score of its neighbours. 
+
+In that sense, a node is important if it is linked to other important nodes. 
+
+In particular, it evaluates the principal eigenvector (which corresponds to the principal eigenvalue) and, since the eigenvector centralities correspond to the principal eigenvector, the node which shows the higher corresponding eigenvector centrality is considered as the most inmportant one in the network.
+
+<br><br><br><br>
+
+#GeneRank Centrality
+
+# Katz Centrality
+
+The Katz centrality considert both the number of neighbours and the further connections of a node in the network, so it considers a node as important if it has universal connections to other nodes in the network. 
+
+This network measure considers also an **attenuation factor**, which has to be included between 0 and the inverse of the maximum eigenvalue of the adjacency matrix.
+
+<br><br><br><br>
+
+# Subgraph Centrality
+
+The **Subgraph centrality** measures the centrality of a node by considering the participation of each node in all the possible subgraphs of the network, by counting the number of closed walks in the network which start and end at a given node in the network.
+
+
