@@ -71,37 +71,52 @@ Essentially, the node which shows an higher strenght (degree) value is the most 
 
 <br><br><br><br>
 
-# Betweenness Centrality
-
-
-<br><br><br><br>
-
-# Clustering Coefficient
-
-<br><br><br><br>
-
 # Eigenvector Centrality
 
 The **eigenvector centrality** takes into consideration the importance of neighbours of a node in the network, giving each node a score which is proportional to the sum of the score of its neighbours. 
 
-In that sense, a node is important if it is linked to other important nodes. 
+In that sense, a node is important if it is linked to other important nodes.
 
 In particular, it evaluates the principal eigenvector (which corresponds to the principal eigenvalue) and, since the eigenvector centralities correspond to the principal eigenvector, the node which shows the higher corresponding eigenvector centrality is considered as the most inmportant one in the network.
 
 <br><br><br><br>
 
-#GeneRank Centrality
+# Betweenness Centrality
+
+The **Betweenness Centrality** measures the number of shortest paths which include the considered node in the newtork.
+
+In particular, its value correpsonds the fraction of all shortest paths in the network that contain a given node.
+
+<br><br><br><br>
+
+# Clustering Coefficient
+
+The **Clustering Coefficient** measures of the degree to which nodes in the network tend to cluster together.
+
+In particular, its value corresponds to the fraction of node’s neighbors that are neighbors of each other.
+
+<br><br><br><br>
 
 # Katz Centrality
 
-The Katz centrality considert both the number of neighbours and the further connections of a node in the network, so it considers a node as important if it has universal connections to other nodes in the network. 
+The **Katz centrality** considert both the number of neighbours and the further connections of a node in the network, so it considers a node as important if it has universal connections to other nodes in the network. 
 
-This network measure considers also an **attenuation factor**, which has to be included between 0 and the inverse of the maximum eigenvalue of the adjacency matrix.
+This network measure considers also an **attenuation factor**, which has to be included between 0 and the inverse of the maximum eigenvalue of the adjacency matrix (for this reason. the fraction of this maximum value can be inserted as input, and the corresponding value will be automatically computed).
+
+<br><br><br><br>
+
+# GeneRank Centrality
+
+The **PageRank Centrality** measures the transitive influence or connectivity of the nodes of a network, by iteratively distributing one node’s rank (based on degree) over its neighbours or by traversing the network in a random way and counting the frequency of hitting each node during these walks.
+
+This network metric is a variant of the _Eigenvector Centrality_, while the [**GeneRank Centrality**](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-6-233#Sec20) is an adaptation used for biological connectivity matrices.
+
+
 
 <br><br><br><br>
 
 # Subgraph Centrality
 
-The **Subgraph centrality** measures the centrality of a node by considering the participation of each node in all the possible subgraphs of the network, by counting the number of closed walks in the network which start and end at a given node in the network.
+The **Subgraph centrality** measures the centrality of a node by considering the participation of each node in all the possible subgraphs of the network, by counting (inderectly) the number of closed walks in the network which start and end at a given node in the network.
 
-
+So, this network metric evaluates the centrality of a node as th weighted sum of closed walks of different lengths in the network starting and ending at the node itself.
