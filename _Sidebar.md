@@ -9,6 +9,7 @@
    - [**Analysis**](https://github.com/smlacava/Athena/wiki/Analysis)
    - [**Scatter plot analysis**](https://github.com/smlacava/Athena/wiki/Scatter-plot-analysis)
    - [**Epochs analysis**](https://github.com/smlacava/Athena/wiki/Epochs-analysis)
+   - [**Network metrics**](https://github.com/smlacava/Athena/wiki/Network-measures)
    - [**Statistical analysis**](https://github.com/smlacava/Athena/wiki/Statistical-analysis)
      - [Distributions analysis](https://github.com/smlacava/Athena/wiki/Distributions-analysis)
      - [U Test](https://github.com/smlacava/Athena/wiki/U-Test)
