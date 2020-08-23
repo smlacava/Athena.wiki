@@ -53,11 +53,31 @@ These symmetry and zero-diagonal symmetry are the same as the matrix related to 
 
 <br><br><br><br>
 
-# Centrality measures
+# Network metrics
 
-The **centrality** of a given node represents its importance and influence in the network. 
+The network metrics are used to study structural and functional brain networks, because they allows to verify changes in their topological organization, in particular for brain disorders such as the Alzheimer’s Disease and the multiple sclerosis.
+
+<br><br>
+
+In general, the topology of networks can be:
+
+ - binary or weighted
+ 
+ - directed or undirected
+
+Actually, _Athena_ is able to manage binary undirected network metrics, as they are applied to functional connectivity measures.
+
+<br><br>
+
+Most of the analyzed network measures are **centrality** measures, as the centrality of a given node represents its importance and influence in the network. 
 
 There are many different centrality measures, which can have different meanings, so it is necessary to identify the centrality measures which is the most appropriate for the analysis which has to be computed.
+
+<br><br>
+
+Considering the brain networks, the centrality of a node of that network is proportional to the effectiveveness of that node in the information transmission of the brain network.
+
+An example of the use of these measures in brain network analysis is the identification of hub brain regions: the centrality values related to all brain regions are esimated, then a threshold is used as minimum value to determine the hub nodes.
 
 <br><br><br><br>
 
@@ -68,6 +88,10 @@ The Strength (Degree centrality) of a node in a given network is given by the it
 This network metric measures the ability of a node to communicate with other nodes in the same network.
 
 Essentially, the node which shows an higher strenght (degree) value is the most central node, and it is in that sense "_the most important node_".
+
+<br><br>
+
+In brain network analysis, this centrality measure represents the direct impact of the brain region on other adjacent brain regions.
 
 <br><br><br><br>
 
@@ -87,6 +111,10 @@ The **Betweenness Centrality** measures the number of shortest paths which inclu
 
 In particular, its value correpsonds the fraction of all shortest paths in the network that contain a given node.
 
+<br><br>
+
+In brain network analysis, this network metric measures the impact of the brain region on the flow of information across the whole brain network.
+
 <br><br><br><br>
 
 # Clustering Coefficient
@@ -94,6 +122,10 @@ In particular, its value correpsonds the fraction of all shortest paths in the n
 The [**Clustering Coefficient**](https://link.springer.com/article/10.1007%2FBF02289146) measures of the degree to which nodes in the network tend to cluster together.
 
 In particular, its value corresponds to the fraction of node’s neighbors that are neighbors of each other.
+
+<br><br>
+
+[In brain network analysis, the clustering coefficient represents the functional segregation of a brain regions, so the ability for specialized processing to occur within densely interconnected groups of brain regions](https://linkinghub.elsevier.com/retrieve/pii/S105381190901074X).
 
 <br><br><br><br>
 
