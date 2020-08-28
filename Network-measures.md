@@ -23,13 +23,15 @@ Currently, you can compute:
 
  - **Subgraph Centrality**
 
-In particular, it is possible to select the connectivity measure, the frequency band to analyze and the network measure to extract: Athena will automatically extract the connectivity matrix (averaged between the epochs) from each subject, in order to use it as the adjacency matrix on which execute the computations.
+In particular, it is possible to select the connectivity measure and the network measure to extract: Athena will automatically extract the connectivity matrix (averaged between the epochs) from each subject, in order to use it as the adjacency matrix on which execute the computations.
+
+Furthermore, it is also possible to _normalize_ by dividing the vector corresponding to each frequency band for its maximum value, obtaining a network measure matrix which values are between 0 and 1.
 
 <br><br>
 
-At the end of the computation, the resulting vector (locations x 1) related to each subject will be saved in a subfolder of the chosen connectivity measure, named _Networks_, and in particular inside a subdirectory which will have the name of the analyzed network measure.
+At the end of the computation, the resulting matrix (locations x bands) related to each subject will be saved in a subfolder of the chosen connectivity measure, named _Networks_, and in particular inside a subdirectory which will have the name of the analyzed network measure.
 
-Each resulting file will be a _.mat_ file which contains a single variable named _data_, representing the metrics vector, while the files will be named as the name of the frequency band (for example, _4-13Hz_) followed by the subject name.
+Each resulting file will be a _.mat_ file which contains a single variable named _data_, representing the metrics matrix, while the files will be named as the subject name.
 
 <br><br>
 
