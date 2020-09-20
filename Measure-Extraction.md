@@ -97,6 +97,8 @@ The **starting time** is the initial time of the first epoch.
 
 For example, it may be useful in cases such as time series relative to extracted sources, because these computations often imply some effects for the first and the last samples.
 
+<br><br><br><br>
+
 ## <span style="color:blue"></span>
 
 The **total band** is a parameter used in the PSDr extraction only, because it represents the relativization frequency band for this measure.
@@ -109,7 +111,10 @@ Actually, you can extract three types of measures:
 <li> Power measures </li>
 <li> Connectivity measures </li>
 <li> Aperiodic measures </li>
+<li> Entropy measures </li>
 </ul>
+
+<br><br>
 
 ##
 
@@ -121,13 +126,15 @@ This measure has been chosen instead of a classical _power spectral density_ bec
 
 Furthermore, this measure is estimed through the [**Welch's method**](https://ieeexplore.ieee.org/document/1161901).
 
+<br><br>
+
 ##
 
 As **connectivity** measures, you can extract the [**PLV**](https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C) (phase locking value), the [**PLI**](https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.20346) (phase lag index), the (**coherence**)[], the [**AEC**](https://doi.org/10.1038/nn.3101) (amplitude envelope correlation) and the [**corrected AEC**](https://doi.org/10.1038/nn.3101) (**AECc**, or orthogonalized AEC, AECo).
 
 Note that the connectivity measure are [filtered](https://github.com/smlacava/Athena/wiki/filter) before the extraction of the measure.
 
-<br><br><br><br>
+<br><br>
 
 The **PLV** (phase locking value) is a functional connectivity metric that depends on the instantaneous phase of the signals, and it is used in order to investigate on long range synchronization changes inducted by the neural activity.
 
@@ -137,7 +144,7 @@ In particular, PLV represents the absolute value of the averaged phase differenc
 
 Due to its nature, this measure results to be very influenced by the Volume conduction.
 
-<br><br><br><br>
+<br><br>
 
 The **PLI** (phase lag index) is a measure of the asymmetry related to the distributions of the phase differences between two signals, and it reflects the coupling between these time series, searching for a constant phase delay in the asymmetry of the instantaneous phase differences.
 
@@ -147,7 +154,7 @@ This index can assume values between 0 and 1, indicating no interaction and maxi
 
 A pitfall of this measure is that it may often [miss true connections, for example due to small lags or frequency non-stationarities](https://pubmed.ncbi.nlm.nih.gov/25234308/).
 
-<br><br><br><br>
+<br><br>
 
 The **coherence** evaluates similarity in the frequency domain, verifying how similar are the power spectra of two different signals.
 
@@ -158,11 +165,13 @@ As the PLV, the Volume conduction impacts also the coherence, and in particular 
 Furthermore, [coherence can be affected by the amplitude covatiation of the signals](https://pubmed.ncbi.nlm.nih.gov/10619414/), increasing its value as the amplitude covariance increases.
 
 
-<br><br><br><br>
+<br><br>
 
 The **AEC** (amplitude envelope correlation) estimates the degree to which two envelope ﬂuctuations in cortical oscillations are temporally correlated.
 
 Its corrected version, the **AECc** (corrected AEC), is obtained by performing a time-domain orthogonalization procedure on the standard AEC measure.
+
+<br><br>
 
 ##
 
@@ -173,6 +182,14 @@ These measures are aperiodic background parameters of the signal spectrum, arrhy
 In particular, the Offset represents the y-intercept of the model fit, while the Exponent is the exponent χ in the 1/f<sup>χ</sup> formulation (it is equivalent to the slope of a linear fit in the log-log space, with a sign flip).
 
 These measures are extracted in a single frequency band (so, if you insert more than 2 cut frequencies, the toolbox will evaluate them in a single frequency band between the lower and the higher cut frequency).
+
+<br><br>
+
+##
+
+As **entropy** measure, it is currently available the **Spectral Pntropy** (**SE**), a measure which is able to statistically quantify the amount of uncertainty in the pattern of the normalized power distribution of the signal, which is treated as a probability distribution of which has to be computed the Shannon Entropy (or Information Entropy).
+
+This measure is related to the information theory, and can be also seen as the amount of information contained in the signal spectrum itself.
 
 <br><br><br><br>
 
