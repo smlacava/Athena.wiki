@@ -186,8 +186,23 @@ These measures are extracted in a single frequency band (so, if you insert more 
 <br><br>
 
 ##
+The **entropy** is a measure which quantifies the uncertainty (so, the complexity), and its concept was introduced by Shannon in a statistical sense into information theory (i.e. statistical entropy).
 
-As **entropy** measure, it is currently available the **Spectral Pntropy** (**SE**), a measure which is able to statistically quantify the amount of uncertainty in the pattern of the normalized power distribution of the signal, which is treated as a probability distribution of which has to be computed the Shannon Entropy (or Information Entropy).
+This concept can also be used in biomedical signals, in order to evaluate the amount of uncertainty, so in some sense the amount of information contained in the time series, both in the time-domain and in the frequency-domain.
+
+<br><br>
+
+Considering the **entropy in the time-domain**, _Athena_ allows to evaluate the **Sample Entropy** and the **Approximate Entropy**, and both aim at quantify the predictability of the time series.
+
+Essentially, they evaluates the similarity of segments of signals, giving as result a value which is as higher as the less regular the signal is (for example, random signals tend to have higher entropy values). 
+
+The main difference between Sample Entropy and Approximate Entropy is that the latter involves self-matching and does pairwise matching of similarity between segments.
+
+However, both depend on a tolerance value, _r_, which is essentially a threshold for similarity (0.2 times the standard deviation of the time series by default), and on an embedding dimension, _m_, which is the length of the compared segments (typically equal to 2 or 3, and the first value is here considered by default).
+
+<br><br>
+
+As **entropy in the frequency-domain** measure, it is currently available the **Spectral Entropy** (**SE**), a measure which is able to statistically quantify the amount of uncertainty in the pattern of the normalized power distribution of the signal, which is treated as a probability distribution of which has to be computed the Shannon Entropy (or Information Entropy).
 
 This measure is related to the information theory, and can be also seen as the amount of information contained in the signal spectrum itself.
 
