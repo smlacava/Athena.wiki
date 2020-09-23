@@ -55,7 +55,8 @@ The measures extractably by ATHENA can be divided in:
   - **Offset**
 - *Entropy measures*
   - **Spectral Entropy**
-  
+  - **Sample Entropy**
+  - **Approximate Entropy**
   
 The *parameters* to choose to extract the measures are:
 - **fs**: it is the sampling frequency, it can be automatically chosen if the parameter is present in the time series
