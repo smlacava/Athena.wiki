@@ -29,3 +29,4 @@
  - [**Filter**](https://github.com/smlacava/Athena/wiki/Filter)
  - [**File formats**](https://github.com/smlacava/Athena/wiki/File-formats)
  - [**Command history**](https://github.com/smlacava/Athena/wiki/Command-History)
+ - [**Data normalization**](https://github.com/smlacava/Athena/wiki/Data-normalization)
