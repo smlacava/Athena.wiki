@@ -27,7 +27,7 @@ The main drwaback of this normalization method is that, considering both maximum
 
 ## Min-max normalization
 
-Another common normalization method is the **min-max** normalization: the minimum value of the dataset is transformed into a 0, while the maximum value is transformed into a 1, and every other value becomes a decimal between these two values:
+Another common normalization method is the **min-max** normalization (or **unity-based** normalization): the minimum value of the dataset is transformed into a 0, while the maximum value is transformed into a 1, and every other value becomes a decimal between these two values (i.e. it brings all values into the range [0,1]):
 
 <p align="center">
   <img src="https://render.githubusercontent.com/render/math?math={(data-min)/(max-min)}">
@@ -46,5 +46,7 @@ The **z-score** normalization (or **standard score** normalization) helps avoid 
 </p>
 
 In particular, if the original data has very high standard deviation, the normalized values will be closer to zero.
+
+Its main usage is normalizing errors when the distribution parameters are known, and it works better on normal distributions.
 
 The main drawback of this method is that the normalized data will not have exactly the same scale.
