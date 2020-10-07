@@ -18,7 +18,7 @@ For example, data normalization is here used in extracting the [relative Power S
 The **maximum** normalization method allows scaling data by dividing them for the maximum value showed by the dataset, in such a way that the maximum value of the normalized dataset will be equal to 1:
 
 <p align="center">
-  <img src="https://render.githubusercontent.com/render/math?math={data/max}">
+  <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{data}{max}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{data}{max}" title="\frac{data}{max}" /></a>
 </p>
 
 The main drwaback of this normalization method is that, considering both maximum value, it does not handle outliers very well. 
@@ -30,7 +30,7 @@ The main drwaback of this normalization method is that, considering both maximum
 Another common normalization method is the **min-max** normalization (or **unity-based** normalization): the minimum value of the dataset is transformed into a 0, while the maximum value is transformed into a 1, and every other value becomes a decimal between these two values (i.e. it brings all values into the range [0,1]):
 
 <p align="center">
-  <img src="https://render.githubusercontent.com/render/math?math={(data-min)/(max-min)}">
+  <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{data-min}{max-min}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{data-min}{max-min}" title="\frac{data-min}{max-min}" /></a>
 </p>
 
 As for the previous one, the main drwaback of this normalization method is that it does not handle outliers very well. 
@@ -42,7 +42,7 @@ As for the previous one, the main drwaback of this normalization method is that 
 The **z-score** normalization (or **standard score** normalization) helps avoid the outlier effects, by considering instead the mean μ and the standard deviation (std, or sd) σ:
 
 <p align="center">
-  <img src="https://render.githubusercontent.com/render/math?math={(data-mean)/std}">
+  <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{data-\mu}{\sigma}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{data-\mu}{\sigma}" title="\frac{data-\mu}{\sigma}" /></a>
 </p>
 
 In particular, if the original data has very high standard deviation, the normalized values will be closer to zero.
