@@ -26,6 +26,7 @@
      - [Signals segmentation](https://github.com/smlacava/Athena/wiki/Signals-segmentation)
      - [Signals extraction](https://github.com/smlacava/Athena/wiki/Signals-extraction)
      - [Decompression](https://github.com/smlacava/Athena/wiki/Decompression)
+     - [Resampling](https://github.com/smlacava/Athena/wiki/Resampling)
  - [**Filter**](https://github.com/smlacava/Athena/wiki/Filter)
  - [**File formats**](https://github.com/smlacava/Athena/wiki/File-formats)
  - [**Command history**](https://github.com/smlacava/Athena/wiki/Command-History)
