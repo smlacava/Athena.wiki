@@ -12,6 +12,7 @@ Here, you can select the desired among the currently available ones:
 - Through [**Signals Divider**](https://github.com/smlacava/Athena/wiki/Signals-segmentation), it is possible to split the signals contained in a directory and to save the resulting segments
 - The [**Signals Extraction**](https://github.com/smlacava/Athena/wiki/Signals-extraction) allows you to extract the signals contained inside a directory, and to save them in a .mat format 
 - Through [**File Decompression and Folder Decompression**](https://github.com/smlacava/Athena/wiki/Decompression), you can decompress (_unzip_) your files
+- Through [**Resampling interface**](https://github.com/smlacava/Athena/wiki/Resampling), you can resample all your signals
 
 If you forget the meaning of something or do not know how to choose between the various functionalities, you can pass the cursor of your mouse on the related buttons you will be shown a *tooltip* related to it.
 
