@@ -27,6 +27,7 @@
      - [Signals extraction](https://github.com/smlacava/Athena/wiki/Signals-extraction)
      - [Decompression](https://github.com/smlacava/Athena/wiki/Decompression)
      - [Resampling](https://github.com/smlacava/Athena/wiki/Resampling)
+     - [Common locations extraction](https://github.com/smlacava/Athena/wiki/Extract-common-locations)
  - [**Filter**](https://github.com/smlacava/Athena/wiki/Filter)
  - [**File formats**](https://github.com/smlacava/Athena/wiki/File-formats)
  - [**Command history**](https://github.com/smlacava/Athena/wiki/Command-History)
