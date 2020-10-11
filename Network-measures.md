@@ -111,7 +111,7 @@ In particular, it evaluates the principal eigenvector (which corresponds to the 
 
 The **Betweenness Centrality** measures the number of shortest paths which include the considered node in the newtork.
 
-In particular, its value correpsonds the fraction of all shortest paths in the network that contain a given node.
+In particular, its value corresponds the fraction of all shortest paths in the network that contain a given node.
 
 <br><br>
 
@@ -135,7 +135,7 @@ In particular, its value corresponds to the fraction of node’s neighbors that 
 
 The [**Katz centrality**](https://link.springer.com/article/10.1007%2FBF02289026) considert both the number of neighbours and the further connections of a node in the network, so it considers a node as important if it has universal connections to other nodes in the network. 
 
-This network measure considers also an **attenuation factor**, which has to be included between 0 and the inverse of the maximum eigenvalue of the adjacency matrix (for this reason. the fraction of this maximum value can be inserted as input, and the corresponding value will be automatically computed).
+This network measure considers also an **attenuation factor**, which has to be included between 0 and the inverse of the maximum eigenvalue of the adjacency matrix (for this reason, the fraction of this maximum value can be inserted as input, and the corresponding value will be automatically computed).
 
 <br><br><br><br>
 
