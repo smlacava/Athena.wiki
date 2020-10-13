@@ -14,7 +14,7 @@ It is possible to choose between a guided or a batch mode:
 - The batch mode allows the user to compute the entire study automatically, chosing all the parameters before starting it
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/README_images/pipeline_simple.png" width="600" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/README_images/pipeline_simple.png" width="600" title="Simplified pipeline">
 </p>
 
 The *pipeline* provided by *ATHENA* can be subdivided in 3 main steps:
@@ -26,7 +26,7 @@ The *pipeline* provided by *ATHENA* can be subdivided in 3 main steps:
    performance, allowing to change parameters and to study the discriminant capability of the extracted measures
 
 <p align="center">
-  <img src="https://github.com/smlacava/Athena/blob/master/docs/README_images/pipeline_extended.png" width="800" title="hover text">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/README_images/pipeline_extended.png" width="800" title="Extended pipeline">
 </p>
 
 
@@ -38,6 +38,12 @@ The graphic interface allows:
 - To *change the sampling frequency* (if it is not already present inside the signal files)
 - To *select the locations* to show
 - To *save a piece of signal*, by choosing the *starting time*, the *locations* and the *length of the time window* to save
+
+Other two functionalities are the **spectrum analysis** and the **time-frequency analysis**, which allow to analyze each signal in the frequency domain alone and joined with the time domain, respectively, in a similar way of the display mode.
+
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/README_images/Visual.png" width="400" title="Time and Frequency analysis">
+</p>
 
 
 ## Measure extraction
@@ -102,6 +108,9 @@ Furthermore, the user can execute some visual analysis:
        frequency parameters, or to different parameters of the same measure
 - **Epochs Analysis**: the user can study the variation of a measure through the epochs in every frequency band for a subject
 
+<p align="center">
+  <img src="https://github.com/smlacava/Athena/blob/master/docs/README_images/Analysis.png" width="400" title="Analysis">
+</p>
 
 ## Classification
 Finally, the user can train and test a **Decision Tree** classifier, a **Random Forest** classifier or a Multi-Layer **Neural Network** classifier in order 
