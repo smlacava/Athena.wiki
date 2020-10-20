@@ -15,6 +15,6 @@ When you finish the extraction, you can return to the [Utility interface](https:
 <br><br>
 
 ## A little tip
-To increase your productivity when extracting signal time windows in [**display mode**](https://github.com/smlacava/Athena/wiki/Display-mode), you can extract only the desired channels from a single signal, and extract all channels from the others, avoiding having to select them all individually.
+To increase your productivity when extracting signal time windows in [display mode](https://github.com/smlacava/Athena/wiki/Display-mode), you can extract only the desired channels from a single signal, and extract all channels from the others, avoiding having to select them all individually.
 
 Finally, you can use the Common locations interface to extract common channels from all signals.
