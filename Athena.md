@@ -4,7 +4,9 @@
 
 
 
-When you open **Athena**, the first showed screen is the following:
+When you open **Athena**, its version will be checked, and compared with the last remote version (if any Internet connection is available), allowing to automatically update the local one if a newer version has been released.
+
+After this version check, the first showed screen is the following:
 
 ![](https://github.com/smlacava/Athena/blob/master/docs/Athena.png)
 
