@@ -45,6 +45,8 @@ Let's learn how this interface works
 
 To **switch between signals** you can use the _< Previous_ button to show the previous case, or the _Next >_ button to show the following one.
 
+Otherwise, it is possible to select a specific time series, through the 👤 button on the toolbar.
+
 <p align="center">
   <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/subjects_switch.png" width="1000" title="hover text">
 </p>
