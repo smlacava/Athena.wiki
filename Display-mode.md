@@ -151,6 +151,10 @@ Finally, if you need some information can always use the **help button**, which 
      <img src="https://github.com/smlacava/Athena/blob/master/docs/display_mode/help.png" width="1000" title="hover text">
 </p>
 
+##
+
+This mode also allows to use some speech commands by pressing the spacebar (you can find the list of commands in the [speech command page](https://github.com/smlacava/Athena/wiki/Speech-commands) of the wiki).
+
 ## <span style="color:blue"></span>
 
 When you have finished analyzing visually and extracting segments of signals, you can immediately start to perform a study with the pipeline offered by _Athena_, or perhaps continue the visual analysis in the frequency domain.
