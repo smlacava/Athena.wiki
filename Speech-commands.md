@@ -4,7 +4,7 @@
 
 
 
-Either in [Display mode](https://github.com/smlacava/Athena/wiki/Display-mode), in [Frequency mode](https://github.com/smlacava/Athena/wiki/Spectrum-mode) and in [Time-Frequency mode](https://github.com/smlacava/Athena/wiki/Time-frequency-mode) it is possible to use some speech commands by pressing the space bar.
+Either in [Display mode](https://github.com/smlacava/Athena/wiki/Display-mode), in [Frequency mode](https://github.com/smlacava/Athena/wiki/Spectrum-mode) and in [Time-Frequency mode](https://github.com/smlacava/Athena/wiki/TF-mode) it is possible to use some speech commands by pressing the space bar.
 
 The list of speech commands are:
  - _Left_, to shift the time window one second backwards
