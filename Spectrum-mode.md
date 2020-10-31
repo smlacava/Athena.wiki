@@ -118,6 +118,10 @@ This Welch's method is able to smooth over non-systematic noise, so it shows mor
 
 <br><br><br><br>
 
+##
+
+This mode also allows to use some speech commands by pressing the spacebar (you can find the list of commands in the [speech command page](https://github.com/smlacava/Athena/wiki/Speech-commands) of the wiki).
+
 ## Ready to go?
 
 When you have finished analyzing visually the power spectra, you can immediately start to perform a study with the pipeline offered by _Athena_, or perhaps continue the visual analysis in the frequency domain.
