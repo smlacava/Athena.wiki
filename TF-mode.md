@@ -24,7 +24,11 @@ In particular, increasing the number of cycles means a better spectral precision
 
 <br><br><br><br>
 
-#
+##
+
+This mode also allows to use some speech commands by pressing the spacebar (you can find the list of commands in the [speech command page](https://github.com/smlacava/Athena/wiki/Speech-commands) of the wiki).
+
+##
 
 Now, you can start to anayze your signals, or return to the [**initial interface**](https://github.com/smlacava/Athena/wiki/Athena) in order to select other modes.
 
