@@ -15,6 +15,7 @@ Here, you can select the desired among the currently available ones:
 - Through the [**Resampling**](https://github.com/smlacava/Athena/wiki/Resampling) interface, you can resample all your signals
 - The [**Common Locations**](https://github.com/smlacava/Athena/wiki/Extract-common-locations) interface allows you to extract the only common locations from your time series
 - The [**Common Subjects**](https://github.com/smlacava/Athena/wiki/Extract-common-subjects) interface allows you to extract the only common subjects from two different directories
+- The [**History to Script**](https://github.com/smlacava/Athena/wiki/History-to-Script) interface allows you to create a script from the history of the toolbox related to the current session
 
 If you forget the meaning of something or do not know how to choose between the various functionalities, you can pass the cursor of your mouse on the related buttons you will be shown a *tooltip* related to it.
 
