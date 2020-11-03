@@ -29,6 +29,7 @@
      - [Resampling](https://github.com/smlacava/Athena/wiki/Resampling)
      - [Common locations extraction](https://github.com/smlacava/Athena/wiki/Extract-common-locations)
      - [Common subjects extraction](https://github.com/smlacava/Athena/wiki/Extract-common-subjects)
+     - [History to Script](https://github.com/smlacava/Athena/wiki/History-to-Script)
  - [**Filter**](https://github.com/smlacava/Athena/wiki/Filter)
  - [**File formats**](https://github.com/smlacava/Athena/wiki/File-formats)
  - [**Command history**](https://github.com/smlacava/Athena/wiki/Command-History)
