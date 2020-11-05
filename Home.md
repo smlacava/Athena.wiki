@@ -54,6 +54,8 @@ The measures extractably by ATHENA can be divided in:
   - **AEC** (Amplitude Envelope Correlation)
   - **Corrected AEC**
   - **Coherence** 
+  - **Coherency**
+  - **Mutual Information**
 - *Power measures*
   - **relative PSD** (Power Spectral Density) 
 - *Background measures*
@@ -63,6 +65,7 @@ The measures extractably by ATHENA can be divided in:
   - **Spectral Entropy**
   - **Sample Entropy**
   - **Approximate Entropy**
+  - **Discretized Entropy**
   
 The *parameters* to choose to extract the measures are:
 - **fs**: it is the sampling frequency, it can be automatically chosen if the parameter is present in the time series
