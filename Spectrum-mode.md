@@ -31,7 +31,7 @@ Now you can push the _Next >_ button and go to watch your signals.
 
 <br><br><br><br>
 
-# <span style="color:blue">Display the signals</span>
+# <span style="color:blue">Display the spectra</span>
 
 In the following interface you can watch the first of the signals' power spectrum related to the data files contained in your data directory.
 
@@ -106,6 +106,7 @@ Finally, if you need some information can always use the **help button**, which 
 </p>
 
 ## <span style="color:blue"></span>
+
 <br><br><br><br>
 
 ## Power estimation
