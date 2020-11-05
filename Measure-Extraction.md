@@ -192,13 +192,21 @@ This concept can also be used in biomedical signals, in order to evaluate the am
 
 <br><br>
 
-Considering the **entropy in the time-domain**, _Athena_ allows to evaluate the **Sample Entropy** and the **Approximate Entropy**, and both aim at quantify the predictability of the time series.
+Considering the **entropy in the time-domain**, _Athena_ allows to evaluate the **Discretized Entropy**, the **Sample Entropy** and the **Approximate Entropy**, and both aim at quantify the predictability of the time series.
 
 Essentially, they evaluates the similarity of segments of signals, giving as result a value which is as higher as the less regular the signal is (for example, random signals tend to have higher entropy values). 
 
 The main difference between Sample Entropy and Approximate Entropy is that the latter involves self-matching and does pairwise matching of similarity between segments.
 
 However, both depend on a tolerance value, _r_, which is essentially a threshold for similarity (0.2 times the standard deviation of the time series by default), and on an embedding dimension, _m_, which is the length of the compared segments (typically equal to 2 or 3, and the first value is here considered by default).
+
+<br><br>
+
+The **Discretized Entropy** is computed by evaluating the probabilities which fall in a set of bins, computed through the [Freedman‐Diaconis rule](https://link.springer.com/article/10.1007%2FBF01025868), and then applying the entropy formula:
+
+  <a href="https://www.codecogs.com/eqnedit.php?latex=H(X)=-\sum_{i=1}^{n}p(x_{i})log_{2}p(x_{i})" target="_blank" align="center">
+    <img src="https://latex.codecogs.com/gif.latex?H(X)=-\sum_{i=1}^{n}p(x_{i})log_{2}p(x_{i})" title="H(X)=-\sum_{i=1}^{n}p(x_{i})log_{2}p(x_{i})" />
+  </a>
 
 <br><br>
 
