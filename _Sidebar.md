@@ -35,3 +35,4 @@
  - [**Command history**](https://github.com/smlacava/Athena/wiki/Command-History)
  - [**Data normalization**](https://github.com/smlacava/Athena/wiki/Data-normalization)
  - [**Speech commands**](https://github.com/smlacava/Athena/wiki/Speech-commands)
+ - [**Shortcut commands**](https://github.com/smlacava/Athena/wiki/Shortcut-commands)
