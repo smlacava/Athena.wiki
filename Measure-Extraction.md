@@ -130,7 +130,7 @@ Furthermore, this measure is estimed through the [**Welch's method**](https://ie
 
 ##
 
-As **connectivity** measures, you can extract the [**PLV**](https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C) (phase locking value), the [**PLI**](https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.20346) (phase lag index), the (**coherence**)[], the [**AEC**](https://doi.org/10.1038/nn.3101) (amplitude envelope correlation) and the [**corrected AEC**](https://doi.org/10.1038/nn.3101) (**AECc**, or orthogonalized AEC, AECo).
+As **connectivity** measures, you can extract the [**PLV**](https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C) (phase locking value), the [**PLI**](https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.20346) (phase lag index), the **coherence** (also known as **magnitude squared coherence**), the **coherency**, the [**mutual information**](https://ieeexplore.ieee.org/document/6773024) the [**AEC**](https://doi.org/10.1038/nn.3101) (amplitude envelope correlation) and the [**corrected AEC**](https://doi.org/10.1038/nn.3101) (**AECc**, or orthogonalized AEC, AECo).
 
 Note that the connectivity measure are [filtered](https://github.com/smlacava/Athena/wiki/filter) before the extraction of the measure.
 
@@ -163,6 +163,12 @@ Its value is directly proportional to the similarity level, so that two identica
 As the PLV, the Volume conduction impacts also the coherence, and in particular it results in high values of this measure, especially for closer electrodes. 
 
 Furthermore, [coherence can be affected by the amplitude covatiation of the signals](https://pubmed.ncbi.nlm.nih.gov/10619414/), increasing its value as the amplitude covariance increases.
+
+<br><br>
+
+The **mutual information** between two random variables measures the mutual dependence between them, quantifying the amount of information obtained by a variable observing the other and vice versa.
+
+It is computed by evaluating the Discretized Entropy (you can find a brief explaination below, under the _Entropy measures_ section) of each time series, here representing a random variable, using the average of the bins which are considered for computing the different entropies values, and then adding one entropy value to the other and subtracting the joint entropy (the amount of information which are equal between the two signals).
 
 
 <br><br>
@@ -207,6 +213,7 @@ The **Discretized Entropy** is computed by evaluating the probabilities which fa
   <a href="https://www.codecogs.com/eqnedit.php?latex=H(X)=-\sum_{i=1}^{n}p(x_{i})log_{2}p(x_{i})" target="_blank" align="center">
     <img src="https://latex.codecogs.com/gif.latex?H(X)=-\sum_{i=1}^{n}p(x_{i})log_{2}p(x_{i})" title="H(X)=-\sum_{i=1}^{n}p(x_{i})log_{2}p(x_{i})" />
   </a>
+
 
 <br><br>
 
