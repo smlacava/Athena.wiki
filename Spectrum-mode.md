@@ -118,9 +118,11 @@ This Welch's method is able to smooth over non-systematic noise, so it shows mor
 
 <br><br><br><br>
 
-##
+## Speech commands and shortcuts
 
 This mode also allows to use some speech commands by pressing the spacebar (you can find the list of commands in the [speech command page](https://github.com/smlacava/Athena/wiki/Speech-commands) of the wiki).
+
+Some shortcuts are also provided by this interface, listed in the [related page of the wiki](https://github.com/smlacava/Athena/wiki/Shortcut-commands).
 
 ## Ready to go?
 
