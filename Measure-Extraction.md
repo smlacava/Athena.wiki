@@ -132,9 +132,17 @@ Furthermore, this measure is estimed through the [**Welch's method**](https://ie
 
 ##
 
-As **connectivity** measures, you can extract the [**PLV**](https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C) (phase locking value), the [**PLI**](https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.20346) (phase lag index), the **coherence** (also known as **magnitude squared coherence**), the **coherency**, the [**mutual information**](https://ieeexplore.ieee.org/document/6773024) the [**AEC**](https://doi.org/10.1038/nn.3101) (amplitude envelope correlation) and the [**corrected AEC**](https://doi.org/10.1038/nn.3101) (**AECc**, or orthogonalized AEC, AECo).
+As **connectivity** measures, you can extract the **correlation coefficient**, the [**PLV**](https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C) (phase locking value), the [**PLI**](https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.20346) (phase lag index), the **coherence** (also known as **magnitude squared coherence**), the **coherency**, the [**mutual information**](https://ieeexplore.ieee.org/document/6773024) the [**AEC**](https://doi.org/10.1038/nn.3101) (amplitude envelope correlation) and the [**corrected AEC**](https://doi.org/10.1038/nn.3101) (**AECc**, or orthogonalized AEC, AECo).
 
 Note that the connectivity measure are [filtered](https://github.com/smlacava/Athena/wiki/filter) before the extraction of the measure.
+
+<br><br>
+
+The **correlation coefficient** is a statistical measure which estimates the linear correlation between two variables (representing two time series, in this case).
+
+The range of values for this measure is between 1 and -1, identifying a total positive correlation and a total negative correlation, respectively, while a value equal to 0 identify that there is not any linear correlation between the considered variables.
+
+Here, the correlation coefficient is computed as its absolute value, so it is evaluated only the amplitude of the correlation, without considering its sign.
 
 <br><br>
 
