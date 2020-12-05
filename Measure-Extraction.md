@@ -112,6 +112,7 @@ Actually, you can extract three types of measures:
 <li> Connectivity measures </li>
 <li> Aperiodic measures </li>
 <li> Entropy measures </li>
+<li> Autocorrelation measures </li>
 </ul>
 
 <br><br>
@@ -220,6 +221,12 @@ The **Discretized Entropy** is computed by evaluating the probabilities which fa
 As **entropy in the frequency-domain** measure, it is currently available the **Spectral Entropy** (**SE**), a measure which is able to statistically quantify the amount of uncertainty in the pattern of the normalized power distribution of the signal, which is treated as a probability distribution of which has to be computed the Shannon Entropy (or Information Entropy).
 
 This measure is related to the information theory, and can be also seen as the amount of information contained in the signal spectrum itself.
+
+<br><br>
+
+The *autocorrelation* is the correlation of a time series with a delayed copy of itself, and represents the similarity between delayed "pieces of them" (observations) as a function of the delay (time lag) between them.
+
+The **Hurst exponent** (or **Hurst coefficient**) is a measure of long-term memory of signals, and it is related to the autocorrelations of them and the rate at which these decrease as the lag between pairs of values increases.
 
 <br><br><br><br>
 
