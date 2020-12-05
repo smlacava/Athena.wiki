@@ -113,6 +113,7 @@ Actually, you can extract three types of measures:
 <li> Aperiodic measures </li>
 <li> Entropy measures </li>
 <li> Autocorrelation measures </li>
+<li> Statistical information </li>
 </ul>
 
 <br><br>
@@ -224,9 +225,15 @@ This measure is related to the information theory, and can be also seen as the a
 
 <br><br>
 
+##
+
 The *autocorrelation* is the correlation of a time series with a delayed copy of itself, and represents the similarity between delayed "pieces of them" (observations) as a function of the delay (time lag) between them.
 
 The **Hurst exponent** (or **Hurst coefficient**) is a measure of long-term memory of signals, and it is related to the autocorrelations of them and the rate at which these decrease as the lag between pairs of values increases.
+
+<br><br>
+
+The **statistical information** is related to descriptive statistical measure, such as mean, median, variance, standard deviation, kurtosis and skewness, also described in [the related wiki page](https://github.com/smlacava/Athena/wiki/descriptive-statistical-analysis).
 
 <br><br><br><br>
 
