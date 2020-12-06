@@ -6,6 +6,11 @@
 
 The **Common subjects extraction** utility allows you to extract the only common subjects from two different directories.
 
+In order to be considered as belonging to the same subject, the name of the different file has to be equal until one of the non-valid symbols:
+- **-**
+- **_**
+- **.**
+
 The signals will be saved in a subdirectory named _Common Subjects_ of each related directory, in .mat format, inside a struct named _data_ which will have the fields used for the analysis in this toolbox.
 
 Furthermore, from the signals will be saved the only common locations.
