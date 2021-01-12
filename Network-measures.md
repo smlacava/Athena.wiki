@@ -103,7 +103,7 @@ The [**Eigenvector Centrality**](https://www.cambridge.org/core/journals/journal
 
 In that sense, a node is important if it is linked to other important nodes.
 
-In particular, it evaluates the principal eigenvector (which corresponds to the principal eigenvalue) and, since the eigenvector centralities correspond to the principal eigenvector, the node which shows the higher corresponding eigenvector centrality is considered as the most inmportant one in the network.
+In particular, it evaluates the principal eigenvector (which corresponds to the principal eigenvalue) and, since the eigenvector centralities correspond to the principal eigenvector, the node which shows the higher corresponding eigenvector centrality is considered as the most important one in the network.
 
 <br><br><br><br>
 
