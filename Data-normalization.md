@@ -7,7 +7,7 @@ Considering a set of data, the goal of **normalization** is to make every datapo
 
 In particular, normalized values allow the comparison of corresponding normalized values for different datasets and different subjects.
 
-Before go on, it may be useful to read [a brief introduction on the descriptive statistics](https://github.com/smlacava/Athena/wiki/descriptive-statistical-analysis) if the concepts of the mean and of the standard deviation are not clear.
+Before going on, it may be useful to read [a brief introduction on the descriptive statistics](https://github.com/smlacava/Athena/wiki/descriptive-statistical-analysis) if the concepts of the mean and of the standard deviation are not clear.
 
 For example, data normalization is here used in extracting the [relative Power Spectral Density](https://github.com/smlacava/Athena/wiki/Measure-Extraction), and it may be used in extracting the [network measures](https://github.com/smlacava/Athena/wiki/Network-measures).
 
@@ -15,13 +15,13 @@ For example, data normalization is here used in extracting the [relative Power S
 
 ## Maximum normalization
 
-The **maximum** normalization method allows scaling data by dividing them for the maximum value showed by the dataset, in such a way that the maximum value of the normalized dataset will be equal to 1:
+The **maximum** normalization method allows scaling data by dividing them for the maximum value shown by the dataset, in such a way that the maximum value of the normalized dataset will be equal to 1:
 
 <p align="center">
   <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{data}{max}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{data}{max}" title="\frac{data}{max}" /></a>
 </p>
 
-The main drwaback of this normalization method is that, considering both maximum value, it does not handle outliers very well. 
+The main drawback of this normalization method is that considering both maximum values, it does not handle outliers very well. 
 
 <br><br>
 
@@ -33,7 +33,7 @@ Another common normalization method is the **min-max** normalization (or **unity
   <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{data-min}{max-min}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{data-min}{max-min}" title="\frac{data-min}{max-min}" /></a>
 </p>
 
-As for the previous one, the main drwaback of this normalization method is that it does not handle outliers very well. 
+As for the previous one, the main drawback of this normalization method is that it does not handle outliers very well. 
 
 <br><br>
 
@@ -45,7 +45,7 @@ The **z-score** normalization (or **standard score** normalization) helps avoid 
   <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{data-\mu}{\sigma}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{data-\mu}{\sigma}" title="\frac{data-\mu}{\sigma}" /></a>
 </p>
 
-In particular, if the original data has very high standard deviation, the normalized values will be closer to zero.
+In particular, if the original data has a very high standard deviation, the normalized values will be closer to zero.
 
 Its main usage is normalizing errors when the distribution parameters are known, and it works better on normal distributions.
 
