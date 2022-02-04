@@ -106,7 +106,7 @@ The **total band** is a parameter used in the PSDr extraction only, because it r
 To know its use, you can read in the following list, which briefly explains all the extractable measures.
 
 # <span style="color:black">The measures</span>
-Actually, you can extract three types of measures:
+Actually, you can extract 6 types of measures:
 <ul>
 <li> Power measures </li>
 <li> Connectivity measures </li>
